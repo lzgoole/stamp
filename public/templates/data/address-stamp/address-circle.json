@@ -1,0 +1,14 @@
+{
+  "name": "Address Circle",
+  "category": "Address Stamp",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 98, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 92, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "text", "name": "Addr", "text": "Stampy Stamp Maker Street 45", "radius": 84, "spacing": 100, "startPoint": 0, "fontSize": 11, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": false },
+    { "type": "text", "name": "Phone", "text": "Phone 9876273 Company LTD", "radius": 84, "spacing": 95, "startPoint": 0, "fontSize": 11, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": true },
+    { "type": "circle", "name": "Mid", "radius": 55, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Diamond", "text": "◆", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 42, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

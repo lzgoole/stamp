@@ -1,0 +1,13 @@
+{
+  "name": "Bank Official",
+  "category": "Bank Stamps",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 95, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 86, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Bank", "text": "NATIONAL BANK", "radius": 76, "spacing": 80, "startPoint": 0, "fontSize": 16, "fontFamily": "Times New Roman", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Branch", "text": "MAIN BRANCH", "radius": 76, "spacing": 65, "startPoint": 0, "fontSize": 12, "fontFamily": "Times New Roman", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Icon", "text": "$", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 42, "fontFamily": "Georgia", "bold": true, "italic": false }
+  ]
+}

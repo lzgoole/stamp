@@ -1,0 +1,12 @@
+{
+  "name": "Square Official",
+  "category": "Square Seal",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Outer", "width": 70, "height": 70, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "rect", "name": "Inner", "width": 62, "height": 62, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Top", "text": "OFFICIAL", "hPos": 50, "vPos": 42, "rotation": 0, "fontSize": 22, "fontFamily": "Impact", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Bot", "text": "SEAL", "hPos": 50, "vPos": 58, "rotation": 0, "fontSize": 28, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

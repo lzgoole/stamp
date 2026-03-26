@@ -1,0 +1,10 @@
+{
+  "name": "Draft Mark",
+  "category": "Text Stamp",
+  "color": "#be123c",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 85, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Text", "text": "DRAFT", "hPos": 50, "vPos": 50, "rotation": 8, "fontSize": 32, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

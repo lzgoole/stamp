@@ -1,0 +1,12 @@
+{
+  "name": "Return Address",
+  "category": "Address Stamp",
+  "color": "#111827",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 92, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Addr", "text": "123 MAIN ST, CITY, ST 12345", "radius": 80, "spacing": 95, "startPoint": 0, "fontSize": 11, "fontFamily": "Courier New", "bold": false, "italic": false, "reverse": false },
+    { "type": "straight-text", "name": "Name", "text": "JOHN DOE", "hPos": 50, "vPos": 48, "rotation": 0, "fontSize": 18, "fontFamily": "Arial", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Label", "text": "RETURN TO SENDER", "hPos": 50, "vPos": 58, "rotation": 0, "fontSize": 10, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

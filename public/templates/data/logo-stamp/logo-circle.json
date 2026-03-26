@@ -1,0 +1,13 @@
+{
+  "name": "Logo Circle",
+  "category": "Logo Stamp",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 96, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 55, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "YOUR BRAND NAME", "radius": 82, "spacing": 85, "startPoint": 0, "fontSize": 15, "fontFamily": "Verdana", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Tag", "text": "★ ESTABLISHED ★", "radius": 82, "spacing": 70, "startPoint": 0, "fontSize": 12, "fontFamily": "Verdana", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Logo", "text": "LOGO", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 22, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

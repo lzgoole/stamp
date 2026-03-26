@@ -1,0 +1,14 @@
+{
+  "name": "Name & Designation",
+  "category": "Business Stamps",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 95, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 88, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "text", "name": "Company", "text": "COMPANY NAME", "radius": 78, "spacing": 85, "startPoint": 0, "fontSize": 16, "fontFamily": "Times New Roman", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "City", "text": "CITY, STATE", "radius": 78, "spacing": 65, "startPoint": 0, "fontSize": 12, "fontFamily": "Times New Roman", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Name", "text": "YOUR NAME", "hPos": 50, "vPos": 48, "rotation": 0, "fontSize": 14, "fontFamily": "Arial", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Title", "text": "DESIGNATION", "hPos": 50, "vPos": 57, "rotation": 0, "fontSize": 10, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

@@ -1,0 +1,1274 @@
+{
+  "Metadata": {
+    "name": "EditStamp",
+    "title": "在线印章制作工具 – 即时设计自定义印章 ｜ EditStamp",
+    "description": "在 EditStamp 用几分钟即可制作公章、签名章或自定义图案，无需设计基础、无需安装软件。一口价享全格式导出。"
+  },
+  "Common": {
+    "premium": "付费文章",
+    "login": "登录",
+    "logout": "退出",
+    "signUp": "注册",
+    "language": "切换语言",
+    "mode": {
+      "label": "切换模式",
+      "light": "浅色模式",
+      "dark": "深色模式",
+      "system": "跟随系统"
+    },
+    "theme": {
+      "label": "切换主题",
+      "default": "默认",
+      "blue": "蓝色",
+      "green": "绿色",
+      "amber": "橙色",
+      "neutral": "中性"
+    },
+    "copy": "复制",
+    "save": "保存",
+    "saving": "保存中...",
+    "loading": "加载中...",
+    "cancel": "取消",
+    "logoutFailed": "退出失败",
+    "table": {
+      "totalRecords": "总共 {count} 条记录",
+      "noResults": "无结果",
+      "loading": "加载中...",
+      "columns": "列",
+      "rowsPerPage": "每页行数",
+      "page": "页",
+      "firstPage": "第一页",
+      "lastPage": "最后一页",
+      "nextPage": "下一页",
+      "previousPage": "上一页",
+      "ascending": "升序",
+      "descending": "降序"
+    }
+  },
+  "PricingPage": {
+    "title": "价格",
+    "description": "选择最适合您的付费计划",
+    "subtitle": "选择最适合您的付费计划",
+    "unavailable": "定价模块暂未开放",
+    "monthly": "月付",
+    "yearly": "年付",
+    "PricingCard": {
+      "freePrice": "$0",
+      "perMonth": "/月",
+      "perYear": "/年",
+      "popular": "热门",
+      "currentPlan": "当前方案",
+      "yourCurrentPlan": "您的当前方案",
+      "getStartedForFree": "开始免费使用",
+      "getLifetimeAccess": "开启终身会员",
+      "getStarted": "开始免费试用",
+      "notAvailable": "不可用",
+      "daysTrial": "{days} 天试用期"
+    },
+    "CheckoutButton": {
+      "loading": "加载中...",
+      "checkoutFailed": "打开结账页面失败"
+    }
+  },
+  "PricePlans": {
+    "free": {
+      "name": "免费版",
+      "description": "适用于个人使用的基本功能",
+      "features": {
+        "feature-1": "最多3个项目",
+        "feature-2": "1GB存储空间",
+        "feature-3": "基础分析功能",
+        "feature-4": "社区支持"
+      },
+      "limits": {
+        "limit-1": "不支持自定义域名",
+        "limit-2": "不支持自定义品牌",
+        "limit-3": "不支持终身更新"
+      }
+    },
+    "pro": {
+      "name": "专业版",
+      "description": "专业人士的高级功能",
+      "features": {
+        "feature-1": "无限项目",
+        "feature-2": "10GB存储空间",
+        "feature-3": "高级分析功能",
+        "feature-4": "优先支持",
+        "feature-5": "自定义域名"
+      },
+      "limits": {
+        "limit-1": "不支持自定义品牌",
+        "limit-2": "不支持终身更新"
+      }
+    },
+    "lifetime": {
+      "name": "终身版",
+      "description": "一次性付款获得所有高级功能",
+      "features": {
+        "feature-1": "所有专业版功能",
+        "feature-2": "100GB存储空间",
+        "feature-3": "专属支持",
+        "feature-4": "企业级安全",
+        "feature-5": "高级集成",
+        "feature-6": "自定义品牌",
+        "feature-7": "终身更新"
+      }
+    }
+  },
+  "CreditPackages": {
+    "basic": {
+      "name": "基础版",
+      "description": "基础版功能介绍放这里"
+    },
+    "standard": {
+      "name": "标准版",
+      "description": "标准版功能介绍放这里"
+    },
+    "premium": {
+      "name": "高级版",
+      "description": "高级版功能介绍放这里"
+    },
+    "enterprise": {
+      "name": "企业版",
+      "description": "企业版功能介绍放这里"
+    }
+  },
+  "NotFoundPage": {
+    "title": "404",
+    "message": "抱歉，您正在寻找的页面不存在",
+    "backToHome": "返回首页"
+  },
+  "ErrorPage": {
+    "title": "哎呀！出错了！",
+    "tryAgain": "重试",
+    "backToHome": "返回首页"
+  },
+  "StampEditor": {
+    "toolbar": {
+      "templates": "模板",
+      "undo": "撤销",
+      "redo": "重做",
+      "circle": "圆形",
+      "rect": "矩形",
+      "text": "圆排文字",
+      "straightText": "直线文字",
+      "shape": "形状",
+      "icon": "图标",
+      "image": "图片",
+      "export": "导出",
+      "chooseColor": "印章颜色",
+      "shapes": {
+        "circle": "圆形",
+        "rectangle": "矩形",
+        "triangle": "三角形",
+        "starburst": "星爆",
+        "hexagon": "六边形",
+        "rounded-rect": "圆角矩形",
+        "star-of-david": "六芒星",
+        "line": "线条",
+        "star-8": "八角星",
+        "octagon": "八边形",
+        "ellipse": "椭圆",
+        "pentagon": "五边形",
+        "diamond": "菱形",
+        "rounded-rect-2": "圆角矩形2",
+        "star": "五角星"
+      },
+      "icons": {
+        "star": "星形",
+        "check": "对勾",
+        "medical": "医疗",
+        "building": "建筑",
+        "library": "图书馆",
+        "veterinary": "兽医"
+      },
+      "imageType": "图片类型",
+      "uploadSvgPng": "上传（推荐 SVG/PNG）"
+    },
+    "sidebar": {
+      "templates": "模板",
+      "collapse": "收起",
+      "expand": "展开模板栏",
+      "openGallery": "打开模板库",
+      "noTemplates": "该分类下暂无模板",
+      "templatesCount": "个模板",
+      "uploadImageTemplate": "上传图片生成模板",
+      "uploadImageShort": "上传图片",
+      "uploadImageOnly": "请上传图片文件",
+      "uploadImageTemplateComingSoon": "上传生成模板功能开发中，敬请期待",
+      "shapeCircle": "圆形",
+      "shapeSquare": "方形",
+      "shapeTriangle": "三角形",
+      "all": "全部",
+      "category": "分类",
+      "addressStamp": "地址章",
+      "bankStamps": "银行章",
+      "businessStamps": "商务章",
+      "chineseSeal": "中文印章",
+      "companySeals": "公司章",
+      "stampReceived": "收讫章"
+    },
+    "gallery": {
+      "title": "模板库",
+      "chooseShape": "选择形状：",
+      "back": "返回编辑"
+    },
+    "layers": {
+      "title": "图层",
+      "lock": "锁定",
+      "unlock": "解锁",
+      "show": "显示",
+      "hide": "隐藏",
+      "delete": "删除"
+    },
+    "canvas": {
+      "placeholder": "画布区域",
+      "background": "背景",
+      "opacity": "透明度",
+      "plateSize": "印章尺寸",
+      "mm": "mm",
+      "agingEffect": "做旧效果",
+      "agingIntensity": "做旧强度",
+      "cancelAging": "取消做旧",
+      "download": "下载",
+      "downloadAll": "全部下载",
+      "saveTemplate": "存为模板",
+      "saveTemplateHint": "将当前设计保存为模板，便于下次使用。",
+      "saveTemplatePlaceholder": "模板名称",
+      "saveTemplateNameRequired": "请输入模板名称。",
+      "myTemplates": "我的模板",
+      "useTemplate": "使用",
+      "deleteTemplate": "删除",
+      "noSavedTemplates": "暂无保存的模板，请先使用「存为模板」保存当前设计。",
+      "plateModalTitleCircle": "圆形印章",
+      "plateModalTitleTriangle": "三角形印章",
+      "plateModalTitleRect": "矩形印章",
+      "plateModalDiameter": "直径",
+      "plateModalSideLength": "边长",
+      "plateModalSize": "尺寸",
+      "plateModalConfirm": "确定"
+    },
+    "export": {
+      "title": "导出",
+      "hint": "选择格式后将在浏览器中下载。",
+      "formatPng": "PNG (1x)",
+      "formatPng3x": "PNG (3x)",
+      "formatSvg": "SVG",
+      "formatPdf": "PDF",
+      "downloadPng": "下载 PNG",
+      "downloadPng3x": "下载 PNG 3x",
+      "downloadSvg": "下载 SVG",
+      "downloadPdf": "下载 PDF",
+      "downloadAll": "全部下载 (PNG + PNG 3x + SVG + PDF)",
+      "menuPng": "PNG",
+      "menuPng3x": "PNG (3x)",
+      "menuSvg": "SVG",
+      "menuPdf": "PDF",
+      "menuEps": "EPS",
+      "menuDocx": "DOCX"
+    },
+    "panel": {
+      "selectLayer": "请选择一个图层",
+      "circleProperties": "圆形属性",
+      "rectProperties": "矩形属性",
+      "textProperties": "文字属性",
+      "straightTextProperties": "直线文字属性",
+      "iconProperties": "图标属性",
+      "shapeProperties": "形状属性",
+      "imageProperties": "图片属性",
+      "size": "大小",
+      "fill": "填充",
+      "outline": "线框",
+      "filled": "实心",
+      "radius": "半径",
+      "radiusText": "弧线半径",
+      "textLayout": "文字布局",
+      "center": "居中",
+      "topArc": "顶弧",
+      "bottomArc": "底弧",
+      "topLeft": "左上",
+      "topRight": "右上",
+      "bottom": "底部",
+      "distribution": "分布",
+      "startPoint": "起点",
+      "horizontal": "水平",
+      "vertical": "垂直",
+      "rotation": "旋转",
+      "textLayerProps": "文字图层",
+      "noBorderProps": "此图层无矩形/边框属性",
+      "textContent": "文字内容",
+      "fontFamily": "字体",
+      "fontSize": "字号",
+      "bold": "粗体",
+      "italic": "斜体",
+      "reverse": "反向",
+      "invert": "反白",
+      "width": "宽度",
+      "height": "高度",
+      "stroke": "描边",
+      "break": "断线",
+      "borderStyle": "边框样式",
+      "single": "单线",
+      "double": "双线",
+      "triple": "三线",
+      "dashed": "虚线",
+      "dotted": "点线",
+      "vintage": "复古",
+      "rope": "绳纹",
+      "gear": "齿纹",
+      "previewArea": "预览区"
+    }
+  },
+  "AboutPage": {
+    "title": "关于我们",
+    "description": "EditStamp 是一个在线印章制作工具，帮助您即时设计自定义印章。直接在浏览器中添加徽标、印章或文本——无需设计技能。",
+    "authorName": "EditStamp",
+    "authorBio": "在线印章制作工具",
+    "imageAlt": "EditStamp 在线印章制作",
+    "introduction": "👋 你好，这里是 EditStamp，一个在线印章制作工具，帮助您即时设计自定义印章。直接在浏览器中添加徽标、印章或文本——无需设计技能。快速、简单且免费。如果您有任何问题，欢迎联系我们。",
+    "talkWithMe": "联系我",
+    "followMe": "关注我"
+  },
+  "ChangelogPage": {
+    "title": "更新日志",
+    "description": "EditStamp 在线印章制作工具的最新更新与改进",
+    "subtitle": "EditStamp 最新更新与改进"
+  },
+  "ContactPage": {
+    "title": "联系我们",
+    "description": "关于 EditStamp 印章设计、支持或反馈，欢迎联系我们",
+    "subtitle": "我们随时为您解答印章设计相关问题",
+    "form": {
+      "title": "联系我们",
+      "description": "对印章设计、导出格式或使用有疑问？欢迎留言，我们会尽快回复。",
+      "name": "姓名",
+      "email": "邮箱",
+      "message": "消息",
+      "submit": "提交",
+      "submitting": "提交中...",
+      "success": "消息发送成功",
+      "fail": "消息发送失败",
+      "nameMinLength": "姓名必须至少包含 3 个字符",
+      "nameMaxLength": "姓名必须不超过 30 个字符",
+      "emailValidation": "请输入有效的邮箱地址",
+      "messageMinLength": "消息必须至少包含 10 个字符",
+      "messageMaxLength": "消息必须不超过 500 个字符"
+    }
+  },
+  "WaitlistPage": {
+    "title": "等待队列",
+    "description": "抢先获取新印章模板与功能更新",
+    "subtitle": "第一时间了解新模板与新功能",
+    "form": {
+      "title": "加入等待队列",
+      "description": "我们会在新印章模板、导出格式或工具上线时通知您。",
+      "email": "邮箱",
+      "subscribe": "加入等待队列",
+      "subscribing": "加入等待队列中...",
+      "success": "加入等待队列成功",
+      "fail": "加入等待队列失败",
+      "emailValidation": "请输入有效的邮箱地址"
+    }
+  },
+  "Newsletter": {
+    "title": "邮件列表",
+    "subtitle": "加入我们的社区",
+    "description": "订阅邮件列表，及时获取最新消息和更新",
+    "form": {
+      "email": "邮箱",
+      "subscribe": "订阅",
+      "subscribing": "订阅中...",
+      "success": "订阅成功",
+      "fail": "订阅失败",
+      "emailValidation": "请输入有效的邮箱地址"
+    }
+  },
+  "AuthPage": {
+    "login": {
+      "title": "登录",
+      "welcomeBack": "欢迎回来",
+      "email": "邮箱",
+      "password": "密码",
+      "signIn": "登录",
+      "signUpHint": "没有账号？注册",
+      "forgotPassword": "忘记密码？",
+      "signInWithGoogle": "使用 Google 登录",
+      "signInWithGitHub": "使用 GitHub 登录",
+      "showPassword": "显示密码",
+      "hidePassword": "隐藏密码",
+      "or": "或以社媒账号登录",
+      "emailRequired": "请输入邮箱",
+      "passwordRequired": "请输入密码",
+      "captchaInvalid": "验证码验证失败",
+      "captchaError": "验证码验证出错"
+    },
+    "register": {
+      "title": "注册",
+      "createAccount": "创建账号",
+      "name": "姓名",
+      "email": "邮箱",
+      "password": "密码",
+      "signUp": "注册",
+      "signInHint": "已经有账号？登录",
+      "checkEmail": "请检查您的邮箱",
+      "showPassword": "显示密码",
+      "hidePassword": "隐藏密码",
+      "nameRequired": "请输入姓名",
+      "emailRequired": "请输入邮箱",
+      "passwordRequired": "请输入密码",
+      "captchaInvalid": "验证码验证失败",
+      "captchaError": "验证码验证出错"
+    },
+    "forgotPassword": {
+      "title": "忘记密码",
+      "email": "邮箱",
+      "send": "发送重置密码链接",
+      "backToLogin": "返回登录",
+      "checkEmail": "请检查您的邮箱",
+      "emailRequired": "请输入邮箱"
+    },
+    "resetPassword": {
+      "title": "重置密码",
+      "password": "密码",
+      "reset": "重置密码",
+      "backToLogin": "返回登录",
+      "showPassword": "显示密码",
+      "hidePassword": "隐藏密码",
+      "minLength": "密码必须至少包含 8 个字符"
+    },
+    "error": {
+      "title": "哎呀！出错了！",
+      "tryAgain": "请重试",
+      "backToLogin": "返回登录",
+      "checkEmail": "请检查您的邮箱"
+    },
+    "common": {
+      "termsOfService": "服务条款",
+      "privacyPolicy": "隐私政策",
+      "byClickingContinue": "继续即表示您同意我们的 ",
+      "and": " 和 "
+    }
+  },
+  "BlogPage": {
+    "title": "博客",
+    "description": "印章设计技巧与指南 — 模板、格式与教程",
+    "subtitle": "印章设计技巧与指南",
+    "author": "作者",
+    "categories": "分类",
+    "tableOfContents": "目录",
+    "readTime": "{minutes} 分钟阅读",
+    "all": "全部",
+    "noPostsFound": "没有找到文章",
+    "allPosts": "全部文章",
+    "morePosts": "更多文章"
+  },
+  "DocsPage": {
+    "toc": "目录",
+    "search": "搜索文档",
+    "lastUpdate": "最后更新于",
+    "searchNoResult": "没有结果",
+    "previousPage": "上一页",
+    "nextPage": "下一页",
+    "chooseLanguage": "选择语言",
+    "title": "EditStamp 文档",
+    "homepage": "首页"
+  },
+  "PremiumContent": {
+    "title": "解锁付费内容",
+    "description": "订阅我们的付费计划，访问所有付费内容和独家内容。",
+    "upgradeCta": "立即升级",
+    "benefit1": "所有内容",
+    "benefit2": "独家内容",
+    "benefit3": "随时取消",
+    "signIn": "登录",
+    "loginRequired": "登录以继续阅读",
+    "loginDescription": "这是一篇付费内容，请登录您的账户以访问完整内容。",
+    "checkingAccess": "检查阅读权限...",
+    "loadingContent": "加载完整内容..."
+  },
+  "Marketing": {
+    "navbar": {
+      "home": {
+        "title": "首页"
+      },
+      "features": {
+        "title": "功能"
+      },
+      "pricing": {
+        "title": "价格"
+      },
+      "blog": {
+        "title": "博客"
+      },
+      "docs": {
+        "title": "文档"
+      },
+      "ai": {
+        "title": "AI 工具",
+        "items": {
+          "text": {
+            "title": "AI 文本",
+            "description": "展示如何使用 AI 生成精彩文本"
+          },
+          "image": {
+            "title": "AI 图像",
+            "description": "展示如何使用 AI 生成精美图像"
+          },
+          "chat": {
+            "title": "AI 聊天",
+            "description": "展示如何使用 AI 与客户聊天"
+          },
+          "video": {
+            "title": "AI 视频",
+            "description": "展示如何使用 AI 生成惊人视频"
+          },
+          "audio": {
+            "title": "AI 音频",
+            "description": "展示如何使用 AI 生成动听音频"
+          }
+        }
+      },
+      "pages": {
+        "title": "内置页面",
+        "items": {
+          "about": {
+            "title": "关于我们",
+            "description": "了解 EditStamp 在线印章制作工具"
+          },
+          "contact": {
+            "title": "联系我们",
+            "description": "获取印章设计、导出或使用方面的帮助"
+          },
+          "waitlist": {
+            "title": "等待队列",
+            "description": "获取新模板与功能上线通知"
+          },
+          "changelog": {
+            "title": "更新日志",
+            "description": "EditStamp 最新更新"
+          },
+          "roadmap": {
+            "title": "路线图",
+            "description": "探索我们的未来计划和即将推出的功能"
+          },
+          "cookiePolicy": {
+            "title": "Cookie 政策",
+            "description": "EditStamp 在本站如何使用 Cookie"
+          },
+          "privacyPolicy": {
+            "title": "隐私政策",
+            "description": "使用 EditStamp 时我们如何保护您的数据"
+          },
+          "termsOfService": {
+            "title": "服务条款",
+            "description": "使用 EditStamp 印章制作服务的条款"
+          }
+        }
+      },
+      "blocks": {
+        "title": "内置组件",
+        "items": {
+          "magicui": {
+            "title": "MagicUI 组件"
+          },
+          "hero-section": {
+            "title": "Hero 组件"
+          },
+          "logo-cloud": {
+            "title": "Logo Cloud 组件"
+          },
+          "features": {
+            "title": "Features 组件"
+          },
+          "integrations": {
+            "title": "Integrations 组件"
+          },
+          "content": {
+            "title": "Content 组件"
+          },
+          "stats": {
+            "title": "Stats 组件"
+          },
+          "team": {
+            "title": "Team 组件"
+          },
+          "testimonials": {
+            "title": "Testimonials 组件"
+          },
+          "callToAction": {
+            "title": "Call to Action 组件"
+          },
+          "footer": {
+            "title": "Footer 组件"
+          },
+          "pricing": {
+            "title": "Pricing 组件"
+          },
+          "comparator": {
+            "title": "Comparator 组件"
+          },
+          "faq": {
+            "title": "FAQ 组件"
+          },
+          "login": {
+            "title": "Login 组件"
+          },
+          "signup": {
+            "title": "Signup 组件"
+          },
+          "forgot-password": {
+            "title": "Forgot Password 组件"
+          },
+          "contact": {
+            "title": "Contact 组件"
+          }
+        }
+      }
+    },
+    "footer": {
+      "tagline": "即时设计自定义印章——无需设计技能",
+      "product": {
+        "title": "产品",
+        "items": {
+          "features": "功能",
+          "pricing": "价格",
+          "faq": "常见问题"
+        }
+      },
+      "resources": {
+        "title": "资源",
+        "items": {
+          "blog": "博客",
+          "docs": "文档",
+          "changelog": "更新日志",
+          "roadmap": "路线图"
+        }
+      },
+      "company": {
+        "title": "公司",
+        "items": {
+          "about": "关于我们",
+          "contact": "联系我们",
+          "waitlist": "邮件列表"
+        }
+      },
+      "legal": {
+        "title": "法律",
+        "items": {
+          "cookiePolicy": "Cookie政策",
+          "privacyPolicy": "隐私政策",
+          "termsOfService": "服务条款"
+        }
+      }
+    },
+    "avatar": {
+      "dashboard": "工作台",
+      "billing": "账单",
+      "credits": "积分",
+      "settings": "设置"
+    }
+  },
+  "Dashboard": {
+    "dashboard": {
+      "title": "仪表盘"
+    },
+    "admin": {
+      "title": "系统管理",
+      "users": {
+        "title": "用户管理",
+        "fakeData": "注：只为演示功能，数据为假数据，封禁功能不可用",
+        "error": "获取用户失败",
+        "search": "搜索用户...",
+        "columns": {
+          "columns": "显示列",
+          "name": "姓名",
+          "email": "邮箱",
+          "role": "角色",
+          "createdAt": "创建时间",
+          "customerId": "客户ID",
+          "status": "状态",
+          "banReason": "封禁原因",
+          "banExpires": "封禁到期时间"
+        },
+        "admin": "管理员",
+        "user": "用户",
+        "email": {
+          "verified": "邮箱已验证",
+          "unverified": "邮箱未验证"
+        },
+        "emailCopied": "邮箱已复制到剪贴板",
+        "banned": "账号被封禁",
+        "active": "账号正常",
+        "joined": "加入时间",
+        "updated": "更新时间",
+        "ban": {
+          "reason": "封禁原因",
+          "reasonPlaceholder": "请输入封禁该用户的原因",
+          "defaultReason": "垃圾信息",
+          "never": "永不解禁",
+          "expires": "封禁到期时间",
+          "selectDate": "选择日期",
+          "button": "封禁用户",
+          "success": "用户已被封禁",
+          "error": "封禁用户失败"
+        },
+        "unban": {
+          "button": "解除封禁",
+          "success": "用户已被解除封禁",
+          "error": "解除封禁失败"
+        },
+        "close": "关闭"
+      }
+    },
+    "settings": {
+      "title": "设置",
+      "profile": {
+        "title": "账户",
+        "description": "管理您的账户信息",
+        "avatar": {
+          "title": "头像",
+          "description": "点击上传按钮上传自定义头像",
+          "recommendation": "头像是可选的，但强烈推荐设置",
+          "uploading": "上传中...",
+          "uploadAvatar": "上传头像",
+          "success": "头像更新成功",
+          "fail": "更新头像失败"
+        },
+        "name": {
+          "title": "名字",
+          "description": "请输入您的名字",
+          "placeholder": "名字",
+          "minLength": "请至少使用 3 个字符",
+          "maxLength": "请最多使用 30 个字符",
+          "hint": "请使用 3-30 个字符",
+          "success": "名字更新成功",
+          "fail": "更新名字失败",
+          "saving": "保存中...",
+          "save": "保存"
+        }
+      },
+      "billing": {
+        "title": "账单",
+        "description": "管理您的订阅和账单信息",
+        "status": {
+          "active": "已激活",
+          "trial": "试用中",
+          "free": "免费版",
+          "lifetime": "终身版"
+        },
+        "interval": {
+          "month": "月",
+          "year": "年",
+          "oneTime": "一次性"
+        },
+        "currentPlan": {
+          "title": "当前方案",
+          "description": "您当前的方案详情",
+          "noPlan": "您没有激活的方案"
+        },
+        "CustomerPortalButton": {
+          "loading": "加载中...",
+          "createCustomerPortalFailed": "打开Stripe客户界面失败"
+        },
+        "price": "价格：",
+        "periodStartDate": "周期开始日期：",
+        "periodEndDate": "周期结束日期：",
+        "trialEnds": "试用结束日期：",
+        "freePlanMessage": "您当前使用的是功能有限的免费方案",
+        "lifetimeMessage": "您拥有所有高级功能的终身使用权限",
+        "manageSubscription": "管理订阅和账单",
+        "manageBilling": "管理账单",
+        "upgradePlan": "升级方案",
+        "retry": "重试",
+        "errorMessage": "获取数据失败",
+        "paymentSuccess": "支付成功"
+      },
+      "payment": {
+        "processing": {
+          "title": "正在处理支付",
+          "description": "请稍候，我们正在确认您的支付..."
+        },
+        "success": {
+          "title": "支付成功",
+          "description": "页面自动跳转中..."
+        },
+        "failed": {
+          "title": "支付失败",
+          "description": "您的支付出现了问题"
+        },
+        "timeout": {
+          "title": "处理超时",
+          "description": "支付处理超时，请你稍后重试"
+        },
+        "retry": "重试"
+      },
+      "credits": {
+        "title": "积分",
+        "description": "管理您的积分交易",
+        "tabs": {
+          "balance": "积分余额",
+          "transactions": "交易记录"
+        },
+        "balance": {
+          "title": "积分余额",
+          "description": "您的积分余额",
+          "credits": "积分",
+          "creditsDescription": "您有 {credits} 积分",
+          "creditsExpired": "积分已过期",
+          "creditsAdded": "积分已添加到您的账户",
+          "viewTransactions": "查看积分记录",
+          "retry": "重试",
+          "expiringCredits": "{credits} 积分将在 {days} 天内过期"
+        },
+        "packages": {
+          "title": "积分套餐",
+          "description": "购买积分以使用我们的更多服务",
+          "purchase": "购买",
+          "processing": "处理中...",
+          "popular": "热门",
+          "completePurchase": "请支付订单",
+          "failedToFetchCredits": "获取积分失败",
+          "failedToCreatePaymentIntent": "创建付款意向失败",
+          "failedToInitiatePayment": "发起付款失败",
+          "cancel": "取消",
+          "purchaseFailed": "购买积分失败",
+          "checkoutFailed": "创建支付会话失败",
+          "loading": "加载中...",
+          "pay": "支付"
+        },
+        "transactions": {
+          "title": "积分记录",
+          "error": "获取积分交易记录失败",
+          "search": "搜索积分交易记录...",
+          "paymentIdCopied": "支付ID已复制到剪贴板",
+          "columns": {
+            "columns": "列",
+            "id": "ID",
+            "type": "类型",
+            "description": "描述",
+            "amount": "金额",
+            "remainingAmount": "剩余金额",
+            "paymentId": "支付编号",
+            "expirationDate": "过期日期",
+            "expirationDateProcessedAt": "过期处理时间",
+            "createdAt": "创建时间",
+            "updatedAt": "更新时间"
+          },
+          "types": {
+            "MONTHLY_REFRESH": "每月赠送",
+            "REGISTER_GIFT": "注册赠送",
+            "PURCHASE": "购买积分",
+            "USAGE": "使用积分",
+            "EXPIRE": "过期积分",
+            "SUBSCRIPTION_RENEWAL": "订阅月度积分",
+            "LIFETIME_MONTHLY": "终身月度积分"
+          },
+          "detailViewer": {
+            "title": "积分交易详情",
+            "close": "关闭"
+          },
+          "expired": "已过期",
+          "never": "永不过期"
+        }
+      },
+      "notification": {
+        "title": "通知",
+        "description": "管理您的通知设置",
+        "newsletter": {
+          "title": "订阅",
+          "description": "管理您的邮件列表订阅偏好",
+          "label": "订阅邮件列表",
+          "hint": "您可以随时更改订阅偏好",
+          "emailRequired": "订阅邮件列表需要邮箱",
+          "subscribeSuccess": "成功订阅邮件列表",
+          "subscribeFail": "订阅邮件列表失败",
+          "unsubscribeSuccess": "成功取消订阅邮件列表",
+          "unsubscribeFail": "取消订阅邮件列表失败",
+          "error": "更新订阅时发生错误"
+        }
+      },
+      "security": {
+        "title": "安全",
+        "description": "管理您的安全设置",
+        "updatePassword": {
+          "title": "修改密码",
+          "description": "输入您的当前密码和新密码",
+          "currentPassword": "当前密码",
+          "currentRequired": "当前密码是必填项",
+          "newPassword": "新密码",
+          "newMinLength": "密码必须至少包含 8 个字符",
+          "hint": "请至少使用 8 个字符作为密码",
+          "showPassword": "显示密码",
+          "hidePassword": "隐藏密码",
+          "success": "密码更新成功",
+          "fail": "更新密码失败",
+          "saving": "保存中...",
+          "save": "保存"
+        },
+        "resetPassword": {
+          "title": "重置密码",
+          "description": "重置密码以启用邮箱登录",
+          "info": "重置密码将允许您除了社交登录方式外，还可以使用邮箱和密码登录，您将收到一封包含重置密码链接的电子邮件",
+          "button": "重置密码"
+        },
+        "deleteAccount": {
+          "title": "删除账号",
+          "description": "永久删除您的账号和所有内容",
+          "warning": "此操作是不可逆的，请谨慎操作",
+          "button": "删除账号",
+          "confirmTitle": "删除账号",
+          "confirmDescription": "您确定要删除您的账号吗？此操作无法撤销",
+          "confirm": "删除",
+          "cancel": "取消",
+          "deleting": "删除中...",
+          "success": "账号删除成功",
+          "fail": "删除账号失败"
+        }
+      }
+    },
+    "upgrade": {
+      "title": "升级",
+      "description": "升级到Pro以获取所有功能",
+      "button": "升级"
+    }
+  },
+  "Mail": {
+    "common": {
+      "team": "{name} 团队",
+      "copyright": "©️ {year} 版权所有。"
+    },
+    "verifyEmail": {
+      "title": "你好，{name}。",
+      "body": "请点击下面的链接验证您的邮箱地址。",
+      "confirmEmail": "确认邮箱",
+      "subject": "验证您的邮箱"
+    },
+    "forgotPassword": {
+      "title": "你好，{name}。",
+      "body": "请点击下面的链接重置您的密码。",
+      "resetPassword": "重置密码",
+      "subject": "重置您的密码"
+    },
+    "subscribeNewsletter": {
+      "body": "感谢您订阅我们的邮件列表，我们将为您提供最新的新闻和更新。",
+      "subject": "感谢您的订阅"
+    },
+    "contactMessage": {
+      "name": "姓名: {name}",
+      "email": "邮箱: {email}",
+      "message": "消息: {message}",
+      "subject": "来自网站的联系消息"
+    }
+  },
+  "HomePage": {
+    "title": "EditStamp – 在线印章制作",
+    "description": "在 EditStamp 用几分钟即可制作公章、签名章或自定义图案，无需设计基础、无需安装软件。快速、简单、专业。",
+    "hero": {
+      "title": "在线印章制作工具 – 即时设计自定义印章",
+      "description": "需要商务用章、个人用章或更正式的印章？在 EditStamp，几分钟内即可制作公章、签名章或自定义图案 —— 无需设计基础，无需下载软件。我们的平台像一台强大又易用的印章制作器，为每个人而设计。",
+      "introduction": "EditStamp – 在线印章制作",
+      "primary": "开始制作印章",
+      "secondary": "浏览模板"
+    },
+    "logocloud": {
+      "title": "深受全球用户信赖"
+    },
+    "integration": {
+      "title": "什么是印章设计器？",
+      "subtitle": "在浏览器里设计专属印章",
+      "description": "印章设计器是一种在线工具，让你直接在浏览器里设计并预览自定义印章 —— 无需 Photoshop、Illustrator 等专业软件。只需选择版式、输入文字、添加 Logo，即可实时看到效果。多数印章设计器支持 SVG、PNG、EPS、PDF 等多种格式，既适合电子使用，也适合线下制作。",
+      "learnMore": "了解更多",
+      "items": {
+        "item-1": {
+          "title": "在浏览器中设计",
+          "description": "实时创建和预览印章，无需下载或安装任何软件。"
+        },
+        "item-2": {
+          "title": "无需会用 Photoshop",
+          "description": "选版式、加文字和 Logo、导出即可，零设计经验也能上手。"
+        },
+        "item-3": {
+          "title": "多种导出格式",
+          "description": "支持 SVG、PNG、EPS、PDF 等格式，满足电子与实体制作需求。"
+        },
+        "item-4": {
+          "title": "公章、私章都能做",
+          "description": "可制作公章、公证章、地址章或各类自定义图案。"
+        },
+        "item-5": {
+          "title": "自定义章体与颜色",
+          "description": "可选章体样式、输出颜色（黑/红/蓝），并可预览盖印效果。"
+        },
+        "item-6": {
+          "title": "导出前先预览",
+          "description": "在下载最终文件前，先看到印章的最终效果。"
+        }
+      }
+    },
+    "integration2": {
+      "title": "什么是印章生成器？",
+      "description": "印章生成器是更简化的印章设计工具：选模板、填信息，即可得到可下载的印章图稿，无需自己排版。导出的文件可交给专业厂商制作实体橡皮章、钢印、凸印或传统手章。若你只想快速出图、不想学复杂操作，印章生成器再合适不过。",
+      "primaryButton": "试试 EditStamp",
+      "secondaryButton": "浏览模板"
+    },
+    "features": {
+      "title": "简单工具，专业效果",
+      "subtitle": "我们把流程做得非常直观",
+      "description": "我们的在线印章制作器面向所有人。无论你是需要快速签名章的自由职业者、想给文件加 Logo 的小微企业，还是在准备公证或婚礼用章 —— 我们都有大量可编辑的印章模板供你选用。",
+      "items": {
+        "item-1": {
+          "title": "选一个模板",
+          "description": "圆形、方形、三角形等形状应有尽有。在模板库中选一个最符合你需求的版式即可开始。"
+        },
+        "item-2": {
+          "title": "添加文字与 Logo",
+          "description": "在浏览器里直接添加文字、Logo 或其它内容。全部可编辑，可随时保存，稍后继续。"
+        },
+        "item-3": {
+          "title": "按需格式下载",
+          "description": "导出为 PNG（高清透明底）、SVG（雕刻或缩放）、PDF（正式文件）或 DOCX（直接放进 Word）。一步到位。"
+        },
+        "item-4": {
+          "title": "无需安装软件",
+          "description": "一切在浏览器中完成。不用装软件、不用学复杂操作，做好即可下载。"
+        }
+      }
+    },
+    "features2": {
+      "title": "按需导出格式",
+      "subtitle": "一次设计，多种输出",
+      "description": "你可以按使用场景选择最合适的导出格式。",
+      "feature-1": "PNG – 高清透明背景",
+      "feature-2": "SVG – 适合雕刻或任意缩放",
+      "feature-3": "PDF – 适合正式文件",
+      "feature-4": "DOCX – 可直接插入 Word"
+    },
+    "features3": {
+      "title": "为什么大家选择 EditStamp",
+      "subtitle": "价格透明，没有套路",
+      "description": "不像其他平台按文件类型加价或设置重重限制才能下载，EditStamp 坚持一口价 —— 所有格式、所有工具，统一价格。",
+      "items": {
+        "item-1": {
+          "title": "一口价全包",
+          "description": "不按格式额外收费，所有格式和工具一个价。"
+        },
+        "item-2": {
+          "title": "无套路、无加价",
+          "description": "所见即所得，没有隐藏费用，也没有升级推销。"
+        },
+        "item-3": {
+          "title": "行业超低定价",
+          "description": "我们的定价在行业内极具竞争力，所有格式、模板和工具一价全含。"
+        },
+        "item-4": {
+          "title": "全部权限开放",
+          "description": "所有文件格式、所有模板、所有工具 —— 一个超低价全部享有。"
+        },
+        "item-5": {
+          "title": "几分钟搞定",
+          "description": "几分钟内完成你的印章设计，理想印章只需点几下。"
+        },
+        "item-6": {
+          "title": "可保存、可续编",
+          "description": "支持保存进度，不必一次做完，随时回来继续编辑。"
+        }
+      }
+    },
+    "pricing": {
+      "title": "价格",
+      "subtitle": "价格",
+      "description": "选择最适合您的付费计划"
+    },
+    "faqs": {
+      "title": "常见问题",
+      "subtitle": "如果您有任何问题，请随时联系我们",
+      "items": {
+        "item-1": {
+          "question": "你们提供免费试用吗？",
+          "answer": "是的，我们提供7天的免费试用。"
+        },
+        "item-2": {
+          "question": "如何取消我的订阅？",
+          "answer": "您可以通过访问账单页面取消您的订阅。"
+        },
+        "item-3": {
+          "question": "我可以更改我的计划吗？",
+          "answer": "是的，您可以随时通过访问账单页面更改您的计划。"
+        },
+        "item-4": {
+          "question": "你们的退款政策是什么？",
+          "answer": "是的，我们提供30天的退款保证。"
+        },
+        "item-5": {
+          "question": "找不到您想问的问题？",
+          "answer": "请联系我们的客户支持团队，邮箱地址：support@mksaas.com"
+        }
+      }
+    },
+    "testimonials": {
+      "title": "用户怎么说",
+      "subtitle": "大家喜欢用 EditStamp 设计印章",
+      "items": {
+        "item-1": {
+          "name": "Sarah M.",
+          "role": "自由职业者",
+          "image": "https://randomuser.me/api/portraits/women/1.jpg",
+          "quote": "我急需一个签名章。EditStamp 有现成模板，我改好文字、下了 SVG，不到五分钟搞定。不用装软件，省心。"
+        },
+        "item-2": {
+          "name": "James L.",
+          "role": "小微企业主",
+          "image": "https://randomuser.me/api/portraits/men/6.jpg",
+          "quote": "我们用 EditStamp 做公章和地址章。一个低价包含所有格式，再也不用为要 PDF 又要 SVG 多付钱。"
+        },
+        "item-3": {
+          "name": "Elena K.",
+          "role": "公证员",
+          "image": "https://randomuser.me/api/portraits/women/7.jpg",
+          "quote": "公证章版式正合我意。我改好文字、导出 PDF 给制作商，一周就拿到实物章。简单又专业。"
+        },
+        "item-4": {
+          "name": "Mike T.",
+          "role": "设计师",
+          "image": "https://randomuser.me/api/portraits/men/8.jpg",
+          "quote": "试过不少印章工具，多数把格式拆开卖。EditStamp 一口价全包，所以我换到这儿了。"
+        },
+        "item-5": {
+          "name": "Anna R.",
+          "role": "婚礼策划",
+          "image": "https://randomuser.me/api/portraits/women/4.jpg",
+          "quote": "婚礼用章和感谢卡章都用 EditStamp 做的。模板好看，导出选项多，发给制作方很方便。"
+        },
+        "item-6": {
+          "name": "David C.",
+          "role": "办公室经理",
+          "image": "https://randomuser.me/api/portraits/men/2.jpg",
+          "quote": "说不用设计基础是真的。我选了个圆章模板，加上 Logo 和文字，几分钟就做出专业效果。推荐。"
+        },
+        "item-7": {
+          "name": "Zeki",
+          "role": "ChatExtend 创始人",
+          "image": "https://randomuser.me/api/portraits/men/5.jpg",
+          "quote": "EditStamp 把简单和灵活结合得很好，做公章或个人章都不用碰专业设计软件。"
+        },
+        "item-8": {
+          "name": "Joseph K.",
+          "role": "全栈开发",
+          "image": "https://randomuser.me/api/portraits/men/9.jpg",
+          "quote": "我拿 EditStamp 给客户交付：网页用 SVG、演示用 PNG、印刷用 PDF，一个设计多格式，省很多时间。"
+        },
+        "item-9": {
+          "name": "Khatab W.",
+          "role": "MerakiUI 创建者",
+          "image": "https://randomuser.me/api/portraits/men/10.jpg",
+          "quote": "界面干净、不臃肿。进来、设计、下载，在线印章工具就该这样。"
+        },
+        "item-10": {
+          "name": "Rodrigo A.",
+          "role": "TailwindAwesome 创建者",
+          "image": "https://randomuser.me/api/portraits/men/11.jpg",
+          "quote": "很喜欢 EditStamp。模板结构清晰、操作简单，理想印章真的点几下就有。"
+        },
+        "item-11": {
+          "name": "Eric A.",
+          "role": "Google 开发专家",
+          "image": "https://randomuser.me/api/portraits/men/12.jpg",
+          "quote": "EditStamp 适合所有想做出专业印章、又不想学设计的人。"
+        },
+        "item-12": {
+          "name": "Roland T.",
+          "role": "软件工程师",
+          "image": "https://randomuser.me/api/portraits/men/13.jpg",
+          "quote": "EditStamp 设计得很到位，经验不多也能做出专业印章。理想印章，几步之遥。"
+        }
+      }
+    },
+    "stats": {
+      "title": "为什么选 EditStamp",
+      "subtitle": "简单、快速、实惠",
+      "description": "一口价、全格式、无隐藏费用。几分钟做出你的印章。",
+      "items": {
+        "item-1": {
+          "title": "一口价全包"
+        },
+        "item-2": {
+          "title": "全格式包含"
+        },
+        "item-3": {
+          "title": "无需安装软件"
+        }
+      }
+    },
+    "calltoaction": {
+      "title": "几分钟内做出属于你的印章？",
+      "description": "访问本站试试看 —— 理想印章，只需点几下。",
+      "primaryButton": "开始制作印章",
+      "secondaryButton": "浏览模板"
+    }
+  },
+  "AITextPage": {
+    "title": "AI 文本",
+    "description": "使用 AI 分析网页内容，提取关键信息、功能和见解",
+    "content": "网页内容分析器",
+    "subtitle": "输入网站 URL，使用 AI 分析其内容",
+    "analyzer": {
+      "title": "网页内容分析器",
+      "description": "使用 AI 分析任何网站的内容，提取结构化信息",
+      "placeholder": "输入网站 URL（例如：https://example.com）",
+      "button": "分析网站",
+      "loading": {
+        "scraping": "正在抓取网站内容...",
+        "analyzing": "正在使用 AI 分析内容..."
+      },
+      "results": {
+        "title": "分析结果",
+        "newAnalysis": "分析其他网站",
+        "sections": {
+          "title": "标题",
+          "description": "描述",
+          "introduction": "介绍",
+          "features": "功能",
+          "pricing": "定价",
+          "useCases": "使用场景",
+          "screenshot": "网站截图"
+        }
+      },
+      "errors": {
+        "invalidUrl": "请输入以 http:// 或 https:// 开头的有效 URL",
+        "analysisError": "分析网站失败，请重试。",
+        "networkError": "网络错误，请检查您的连接并重试。",
+        "insufficientCredits": "积分不足，请购买更多积分以继续。"
+      }
+    },
+    "features": {
+      "scraping": {
+        "title": "智能网页抓取",
+        "description": "先进的网页抓取技术从任何网站提取干净、结构化的内容"
+      },
+      "analysis": {
+        "title": "AI 驱动分析",
+        "description": "智能 AI 分析提取关键见解、功能和结构化信息"
+      },
+      "results": {
+        "title": "结构化结果",
+        "description": "获得有组织、易于阅读的结果，包含清晰的部分和可操作的见解"
+      }
+    }
+  },
+  "AIImagePage": {
+    "title": "AI 图片",
+      "description": "EditStamp 帮助您专业高效地创建和编辑内容"
+  },
+  "AIChatPage": {
+    "title": "AI 聊天",
+      "description": "EditStamp 帮助您专业高效地创建和编辑内容"
+  },
+  "AIVideoPage": {
+    "title": "AI 视频",
+      "description": "EditStamp 帮助您专业高效地创建和编辑内容"
+  },
+  "AIAudioPage": {
+    "title": "AI 音频",
+      "description": "EditStamp 帮助您专业高效地创建和编辑内容"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Square Approved",
+  "category": "Square Seal",
+  "color": "#15803d",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Border", "width": 65, "height": 35, "strokeWidth": 5, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Text", "text": "APPROVED", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 28, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Corporate Standard",
+  "category": "Corporate Stamps",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 96, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "circle", "name": "Deco", "radius": 90, "strokeWidth": 2, "lineBreak": 60 },
+    { "type": "text", "name": "Name", "text": "CORPORATE SEAL", "radius": 78, "spacing": 80, "startPoint": 0, "fontSize": 14, "fontFamily": "Times New Roman", "bold": true, "italic": false, "reverse": false },
+    { "type": "straight-text", "name": "L1", "text": "SEAL", "hPos": 50, "vPos": 46, "rotation": 0, "fontSize": 24, "fontFamily": "Times New Roman", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "L2", "text": "DIGITAL", "hPos": 50, "vPos": 56, "rotation": 0, "fontSize": 16, "fontFamily": "Times New Roman", "bold": false, "italic": false }
+  ]
+}

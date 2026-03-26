@@ -1,0 +1,12 @@
+{
+  "name": "Name Card",
+  "category": "Business Stamps",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Border", "width": 72, "height": 45, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Name", "text": "JOHANAT SMITH", "hPos": 50, "vPos": 40, "rotation": 0, "fontSize": 22, "fontFamily": "Arial", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Sub", "text": "JONATAN", "hPos": 50, "vPos": 52, "rotation": 0, "fontSize": 18, "fontFamily": "Arial", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Co", "text": "Company Name", "hPos": 50, "vPos": 63, "rotation": 0, "fontSize": 13, "fontFamily": "Georgia", "bold": false, "italic": true }
+  ]
+}

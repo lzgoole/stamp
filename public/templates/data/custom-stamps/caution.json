@@ -1,0 +1,11 @@
+{
+  "name": "Caution",
+  "category": "Custom Stamps",
+  "color": "#111827",
+  "shape": "triangle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 90, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Icon", "text": "△", "hPos": 50, "vPos": 42, "rotation": 0, "fontSize": 64, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Text", "text": "CAUTION", "hPos": 50, "vPos": 66, "rotation": 0, "fontSize": 16, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

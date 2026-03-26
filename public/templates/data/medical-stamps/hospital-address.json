@@ -1,0 +1,12 @@
+{
+  "name": "Hospital Address",
+  "category": "Medical Stamps",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Border", "width": 78, "height": 55, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Name", "text": "Richmond Hospital", "hPos": 50, "vPos": 34, "rotation": 0, "fontSize": 20, "fontFamily": "Georgia", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Addr1", "text": "7000 Bewerly Hwy", "hPos": 50, "vPos": 47, "rotation": 0, "fontSize": 13, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Addr2", "text": "Richmond, BC V7X 1A2, Canada", "hPos": 50, "vPos": 58, "rotation": 0, "fontSize": 11, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

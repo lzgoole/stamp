@@ -1,0 +1,13 @@
+{
+  "name": "Received Date",
+  "category": "Stamp Received",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Border", "width": 60, "height": 50, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Date", "text": "01. JAN. 2025", "hPos": 55, "vPos": 34, "rotation": 0, "fontSize": 11, "fontFamily": "Courier New", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "R", "text": "R", "hPos": 30, "vPos": 48, "rotation": 0, "fontSize": 52, "fontFamily": "Georgia", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Text", "text": "ECEIVE", "hPos": 57, "vPos": 52, "rotation": 0, "fontSize": 28, "fontFamily": "Georgia", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "D", "text": "D", "hPos": 77, "vPos": 44, "rotation": 0, "fontSize": 42, "fontFamily": "Georgia", "bold": true, "italic": false }
+  ]
+}

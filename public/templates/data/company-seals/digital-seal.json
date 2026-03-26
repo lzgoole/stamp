@@ -1,0 +1,11 @@
+{
+  "name": "Digital Seal",
+  "category": "Company Seals",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Border", "radius": 92, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Company", "text": "ACME SOLUTIONS LTD", "radius": 78, "spacing": 88, "startPoint": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "straight-text", "name": "Center", "text": "DIGITAL SEAL", "hPos": 50, "vPos": 48, "rotation": 0, "fontSize": 16, "fontFamily": "Georgia", "bold": true, "italic": false }
+  ]
+}

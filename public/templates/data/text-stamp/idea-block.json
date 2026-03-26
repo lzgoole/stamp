@@ -1,0 +1,10 @@
+{
+  "name": "IDEA Block",
+  "category": "Text Stamp",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Fill BG", "width": 60, "height": 40, "strokeWidth": 100, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Text", "text": "IDEA", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 42, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

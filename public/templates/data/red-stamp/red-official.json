@@ -1,0 +1,13 @@
+{
+  "name": "Red Official",
+  "category": "Red Stamp",
+  "color": "#be123c",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 95, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 87, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Top", "text": "OFFICIAL DOCUMENT", "radius": 76, "spacing": 85, "startPoint": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Bottom", "text": "AUTHORIZED", "radius": 76, "spacing": 70, "startPoint": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Center", "text": "APPROVED", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 22, "fontFamily": "Georgia", "bold": true, "italic": false }
+  ]
+}

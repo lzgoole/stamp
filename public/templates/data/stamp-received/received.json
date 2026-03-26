@@ -1,0 +1,11 @@
+{
+  "name": "Received",
+  "category": "Stamp Received",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 90, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Text", "text": "RECEIVED", "hPos": 50, "vPos": 46, "rotation": 0, "fontSize": 22, "fontFamily": "Impact", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Date", "text": "Date:________", "hPos": 50, "vPos": 58, "rotation": 0, "fontSize": 12, "fontFamily": "Courier New", "bold": false, "italic": false }
+  ]
+}

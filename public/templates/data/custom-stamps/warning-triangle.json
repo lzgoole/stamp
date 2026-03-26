@@ -1,0 +1,11 @@
+{
+  "name": "Warning Triangle",
+  "category": "Custom Stamps",
+  "color": "#be123c",
+  "shape": "triangle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 95, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Icon", "text": "⚠", "hPos": 50, "vPos": 44, "rotation": 0, "fontSize": 48, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Text", "text": "WARNING", "hPos": 50, "vPos": 64, "rotation": 0, "fontSize": 18, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

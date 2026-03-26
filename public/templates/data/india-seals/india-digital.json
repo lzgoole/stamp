@@ -1,0 +1,12 @@
+{
+  "name": "India Digital",
+  "category": "India Seals",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 92, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "Your Company Pvt Ltd", "radius": 80, "spacing": 90, "startPoint": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": false },
+    { "type": "straight-text", "name": "Center", "text": "DIGITAL SEAL", "hPos": 50, "vPos": 48, "rotation": 0, "fontSize": 16, "fontFamily": "Georgia", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Star", "text": "★", "hPos": 50, "vPos": 37, "rotation": 0, "fontSize": 14, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

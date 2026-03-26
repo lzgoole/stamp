@@ -1,0 +1,17 @@
+{
+  "name": "Bangkok Bank",
+  "category": "Bank Stamps",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Outer", "width": 78, "height": 70, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Logo", "text": "🏦", "hPos": 25, "vPos": 30, "rotation": 0, "fontSize": 28, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Name", "text": "BANGKOK BANK", "hPos": 58, "vPos": 27, "rotation": 0, "fontSize": 16, "fontFamily": "Arial", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Addr", "text": "Dum dim Road,Bangkok.", "hPos": 58, "vPos": 35, "rotation": 0, "fontSize": 9, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Code", "text": "CODE — 123456", "hPos": 50, "vPos": 46, "rotation": 0, "fontSize": 14, "fontFamily": "Courier New", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Line", "text": "————————————————", "hPos": 50, "vPos": 53, "rotation": 0, "fontSize": 8, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Date", "text": "01 MARCH 2021", "hPos": 50, "vPos": 62, "rotation": 0, "fontSize": 16, "fontFamily": "Arial", "bold": true, "italic": false },
+    { "type": "rect", "name": "Cheque Box", "width": 70, "height": 12, "strokeWidth": 2, "lineBreak": 50 },
+    { "type": "straight-text", "name": "Cheque", "text": "CHEQUE RECEIVED /CASH RECEIVED", "hPos": 50, "vPos": 73, "rotation": 0, "fontSize": 8, "fontFamily": "Arial", "bold": false, "italic": true }
+  ]
+}

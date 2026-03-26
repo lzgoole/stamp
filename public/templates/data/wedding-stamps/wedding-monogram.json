@@ -1,0 +1,13 @@
+{
+  "name": "Wedding Monogram",
+  "category": "Wedding Stamps",
+  "color": "#be123c",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 95, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "circle", "name": "Deco", "radius": 88, "strokeWidth": 1, "lineBreak": 40 },
+    { "type": "text", "name": "Names", "text": "JOHN & JANE", "radius": 76, "spacing": 75, "startPoint": 0, "fontSize": 16, "fontFamily": "Georgia", "bold": false, "italic": true, "reverse": false },
+    { "type": "text", "name": "Date", "text": "DECEMBER 25, 2024", "radius": 76, "spacing": 80, "startPoint": 0, "fontSize": 11, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Heart", "text": "♥", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 40, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

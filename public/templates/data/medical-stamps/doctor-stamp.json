@@ -1,0 +1,14 @@
+{
+  "name": "Doctor Stamp",
+  "category": "Medical Stamps",
+  "color": "#be123c",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 94, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 86, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "text", "name": "Hospital", "text": "CITY HOSPITAL", "radius": 76, "spacing": 80, "startPoint": 0, "fontSize": 14, "fontFamily": "Arial", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Dept", "text": "MEDICAL DEPARTMENT", "radius": 76, "spacing": 80, "startPoint": 0, "fontSize": 11, "fontFamily": "Arial", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Cross", "text": "✚", "hPos": 50, "vPos": 46, "rotation": 0, "fontSize": 32, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Dr", "text": "DR. SMITH", "hPos": 50, "vPos": 58, "rotation": 0, "fontSize": 12, "fontFamily": "Arial", "bold": true, "italic": false }
+  ]
+}

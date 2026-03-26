@@ -1,0 +1,13 @@
+{
+  "name": "Reviewed By",
+  "category": "Custom Stamps",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 95, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 60, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "text", "name": "Arc", "text": "shelter associates ltd", "radius": 82, "spacing": 95, "startPoint": 0, "fontSize": 11, "fontFamily": "Georgia", "bold": false, "italic": true, "reverse": true },
+    { "type": "straight-text", "name": "Label", "text": "Reviewed By:", "hPos": 50, "vPos": 44, "rotation": 0, "fontSize": 13, "fontFamily": "Georgia", "bold": false, "italic": true },
+    { "type": "straight-text", "name": "Name", "text": "CHRIS CURCIO", "hPos": 50, "vPos": 55, "rotation": 0, "fontSize": 16, "fontFamily": "Arial", "bold": true, "italic": false }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Court of Justice",
+  "category": "Justice Stamps",
+  "color": "#111827",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 96, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 86, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "COURT OF JUSTICE", "radius": 76, "spacing": 85, "startPoint": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Sub", "text": "DISTRICT COURT", "radius": 76, "spacing": 70, "startPoint": 0, "fontSize": 12, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Icon", "text": "⚖", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 36, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Bold Text",
+  "category": "Text Stamp",
+  "color": "#be123c",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 88, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Text", "text": "CONFIDENTIAL", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 20, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

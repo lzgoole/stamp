@@ -1,0 +1,1274 @@
+{
+  "Metadata": {
+    "name": "EditStamp",
+    "title": "Online Stamp Maker – Design Custom Stamps ｜ EditStamp",
+    "description": "Create your own rubber stamp, company seal, or custom design in minutes at EditStamp. No design skills needed, no software to download. One low price for all formats."
+  },
+  "Common": {
+    "premium": "Premium",
+    "login": "Log in",
+    "logout": "Log out",
+    "signUp": "Sign up",
+    "language": "Switch language",
+    "mode": {
+      "label": "Toggle mode",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "theme": {
+      "label": "Toggle theme",
+      "default": "Default",
+      "blue": "Blue",
+      "green": "Green",
+      "amber": "Amber",
+      "neutral": "Neutral"
+    },
+    "copy": "Copy",
+    "saving": "Saving...",
+    "save": "Save",
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "logoutFailed": "Failed to log out",
+    "table": {
+      "totalRecords": "Total {count} records",
+      "noResults": "No results",
+      "loading": "Loading...",
+      "columns": "Columns",
+      "rowsPerPage": "Rows per page",
+      "page": "Page",
+      "firstPage": "First Page",
+      "lastPage": "Last Page",
+      "nextPage": "Next Page",
+      "previousPage": "Previous Page",
+      "ascending": "Asc",
+      "descending": "Desc"
+    }
+  },
+  "PricingPage": {
+    "title": "Pricing",
+    "description": "Choose the plan that works best for you",
+    "subtitle": "Choose the plan that works best for you",
+    "unavailable": "Pricing is currently unavailable",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "PricingCard": {
+      "freePrice": "$0",
+      "perMonth": "/month",
+      "perYear": "/year",
+      "popular": "Popular",
+      "currentPlan": "Current Plan",
+      "yourCurrentPlan": "Your Current Plan",
+      "getStartedForFree": "Get Started For Free",
+      "getLifetimeAccess": "Get Lifetime Access",
+      "getStarted": "Get Started",
+      "notAvailable": "Not Available",
+      "daysTrial": "{days}-day free trial"
+    },
+    "CheckoutButton": {
+      "loading": "Loading...",
+      "checkoutFailed": "Failed to open checkout page"
+    }
+  },
+  "PricePlans": {
+    "free": {
+      "name": "Free",
+      "description": "Basic features for personal use",
+      "features": {
+        "feature-1": "Up to 3 projects",
+        "feature-2": "1 GB storage",
+        "feature-3": "Basic analytics",
+        "feature-4": "Community support"
+      },
+      "limits": {
+        "limit-1": "Custom domains",
+        "limit-2": "Custom branding",
+        "limit-3": "Lifetime updates"
+      }
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "Advanced features for professionals",
+      "features": {
+        "feature-1": "Unlimited projects",
+        "feature-2": "10 GB storage",
+        "feature-3": "Advanced analytics",
+        "feature-4": "Priority support",
+        "feature-5": "Custom domains"
+      },
+      "limits": {
+        "limit-1": "Custom branding",
+        "limit-2": "Lifetime updates"
+      }
+    },
+    "lifetime": {
+      "name": "Lifetime",
+      "description": "Premium features with one-time payment",
+      "features": {
+        "feature-1": "All Pro features",
+        "feature-2": "100 GB storage",
+        "feature-3": "Dedicated support",
+        "feature-4": "Enterprise-grade security",
+        "feature-5": "Advanced integrations",
+        "feature-6": "Custom branding",
+        "feature-7": "Lifetime updates"
+      }
+    }
+  },
+  "CreditPackages": {
+    "basic": {
+      "name": "Basic",
+      "description": "Basic credits package description"
+    },
+    "standard": {
+      "name": "Standard",
+      "description": "Standard credits package description"
+    },
+    "premium": {
+      "name": "Premium",
+      "description": "Premium credits package description"
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "description": "Enterprise credits package description"
+    }
+  },
+  "NotFoundPage": {
+    "title": "404",
+    "message": "Sorry, the page you are looking for does not exist.",
+    "backToHome": "Back to home"
+  },
+  "ErrorPage": {
+    "title": "Oops! Something went wrong!",
+    "tryAgain": "Try again",
+    "backToHome": "Back to home"
+  },
+  "StampEditor": {
+    "toolbar": {
+      "templates": "Templates",
+      "undo": "Undo",
+      "redo": "Redo",
+      "circle": "Circle",
+      "rect": "Rectangle",
+      "text": "Round Text",
+      "straightText": "Straight Text",
+      "shape": "Shape",
+      "icon": "Icon",
+      "image": "Image",
+      "export": "Export",
+      "chooseColor": "Choose Color",
+      "shapes": {
+        "circle": "Circle",
+        "rectangle": "Rectangle",
+        "triangle": "Triangle",
+        "starburst": "Starburst",
+        "hexagon": "Hexagon",
+        "rounded-rect": "Rounded Rect",
+        "star-of-david": "Star of David",
+        "line": "Line",
+        "star-8": "8-Point Star",
+        "octagon": "Octagon",
+        "ellipse": "Ellipse",
+        "pentagon": "Pentagon",
+        "diamond": "Diamond",
+        "rounded-rect-2": "Rounded Rect 2",
+        "star": "Star"
+      },
+      "icons": {
+        "star": "Star",
+        "check": "Check",
+        "medical": "Medical",
+        "building": "Building",
+        "library": "Library",
+        "veterinary": "Veterinary"
+      },
+      "imageType": "Image Type",
+      "uploadSvgPng": "Upload (SVG/PNG recommended)"
+    },
+    "sidebar": {
+      "templates": "Templates",
+      "collapse": "Collapse",
+      "expand": "Expand template bar",
+      "openGallery": "Open template gallery",
+      "noTemplates": "No templates in this category",
+      "templatesCount": "templates",
+      "uploadImageTemplate": "Upload image to generate template",
+      "uploadImageShort": "Upload image",
+      "uploadImageOnly": "Please upload an image file",
+      "uploadImageTemplateComingSoon": "Upload-to-template feature is coming soon",
+      "shapeCircle": "Circle",
+      "shapeSquare": "Square",
+      "shapeTriangle": "Triangle",
+      "all": "All",
+      "category": "Category",
+      "addressStamp": "Address Stamp",
+      "bankStamps": "Bank Stamps",
+      "businessStamps": "Business Stamps",
+      "chineseSeal": "Chinese Seal",
+      "companySeals": "Company Seals",
+      "stampReceived": "Stamp Received"
+    },
+    "gallery": {
+      "title": "Template Gallery",
+      "chooseShape": "Choose shape:",
+      "back": "Back to edit"
+    },
+    "layers": {
+      "title": "Layers",
+      "lock": "Lock",
+      "unlock": "Unlock",
+      "show": "Show",
+      "hide": "Hide",
+      "delete": "Delete"
+    },
+    "canvas": {
+      "placeholder": "Canvas area",
+      "background": "Background",
+      "opacity": "Opacity",
+      "plateSize": "Plate size",
+      "mm": "mm",
+      "agingEffect": "Aging Effect",
+      "agingIntensity": "Intensity",
+      "cancelAging": "Cancel Aging",
+      "download": "Download",
+      "downloadAll": "Download All",
+      "saveTemplate": "Save Template",
+      "saveTemplateHint": "Save current design as a template for later use.",
+      "saveTemplatePlaceholder": "Template name",
+      "saveTemplateNameRequired": "Please enter a template name.",
+      "myTemplates": "My Templates",
+      "useTemplate": "Use",
+      "deleteTemplate": "Delete",
+      "noSavedTemplates": "No saved templates yet. Use \"Save Template\" to save your current design.",
+      "plateModalTitleCircle": "Circle stamp",
+      "plateModalTitleTriangle": "Triangle stamp",
+      "plateModalTitleRect": "Rectangle stamp",
+      "plateModalDiameter": "Diameter",
+      "plateModalSideLength": "Side length",
+      "plateModalSize": "Size",
+      "plateModalConfirm": "OK"
+    },
+    "export": {
+      "title": "Export",
+      "hint": "Choose format, file will download in browser.",
+      "formatPng": "PNG (1x)",
+      "formatPng3x": "PNG (3x)",
+      "formatSvg": "SVG",
+      "formatPdf": "PDF",
+      "downloadPng": "Download PNG",
+      "downloadPng3x": "Download PNG 3x",
+      "downloadSvg": "Download SVG",
+      "downloadPdf": "Download PDF",
+      "downloadAll": "Download All (PNG + PNG 3x + SVG + PDF)",
+      "menuPng": "PNG",
+      "menuPng3x": "PNG (3x)",
+      "menuSvg": "SVG",
+      "menuPdf": "PDF",
+      "menuEps": "EPS",
+      "menuDocx": "DOCX"
+    },
+    "panel": {
+      "selectLayer": "Select a layer",
+      "circleProperties": "Circle Properties",
+      "rectProperties": "Rect Properties",
+      "textProperties": "Text Properties",
+      "straightTextProperties": "Straight Text Properties",
+      "iconProperties": "Icon Properties",
+      "shapeProperties": "Shape Properties",
+      "imageProperties": "Image Properties",
+      "size": "Size",
+      "fill": "Fill",
+      "outline": "Outline",
+      "filled": "Filled",
+      "radius": "Radius",
+      "radiusText": "Radius text",
+      "textLayout": "Text Layout",
+      "center": "Center",
+      "topArc": "Top Arc",
+      "bottomArc": "Bottom Arc",
+      "topLeft": "Top Left",
+      "topRight": "Top Right",
+      "bottom": "Bottom",
+      "distribution": "Distribution",
+      "startPoint": "Start point",
+      "horizontal": "Horizontal",
+      "vertical": "Vertical",
+      "rotation": "Rotation",
+      "textLayerProps": "Text layer",
+      "noBorderProps": "No border/rect properties for this layer",
+      "textContent": "Text content",
+      "fontFamily": "Font",
+      "fontSize": "Size",
+      "bold": "Bold",
+      "italic": "Italic",
+      "reverse": "Reverse",
+      "invert": "Invert",
+      "width": "WIDTH",
+      "height": "HEIGHT",
+      "stroke": "STROKE",
+      "break": "BREAK",
+      "borderStyle": "BORDER STYLE",
+      "single": "Single",
+      "double": "Double",
+      "triple": "Triple",
+      "dashed": "Dashed",
+      "dotted": "Dotted",
+      "vintage": "Vintage",
+      "rope": "Rope",
+      "gear": "Gear",
+      "previewArea": "Preview"
+    }
+  },
+  "AboutPage": {
+    "title": "About",
+    "description": "EditStamp is an online stamp maker that helps you design custom stamps instantly. Add logos, seals, or text directly in your browser — no design skills needed.",
+    "authorName": "EditStamp",
+    "authorBio": "Online Stamp Maker",
+    "imageAlt": "EditStamp - Online stamp maker",
+    "introduction": "👋 Hi there! This is EditStamp, an online stamp maker that helps you design custom stamps instantly. Add logos, seals, or text directly in your browser — no design skills needed. Fast, easy, and free. If you have any questions, welcome to contact us.",
+    "talkWithMe": "Talk with me",
+    "followMe": "Follow me on X"
+  },
+  "ChangelogPage": {
+    "title": "Changelog",
+    "description": "Latest updates and improvements to EditStamp — the online stamp maker",
+    "subtitle": "Latest updates and improvements to EditStamp"
+  },
+  "ContactPage": {
+    "title": "Contact",
+    "description": "Get in touch about EditStamp — custom stamps, support, or feedback",
+    "subtitle": "We're here to help with your stamp design needs",
+    "form": {
+      "title": "Contact Us",
+      "description": "Questions about stamp design, export formats, or feedback? Reach out to our team.",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Submit",
+      "submitting": "Submitting...",
+      "success": "Message sent successfully",
+      "fail": "Failed to send message",
+      "nameMinLength": "Name must be at least 3 characters",
+      "nameMaxLength": "Name must not exceed 30 characters",
+      "emailValidation": "Please enter a valid email address",
+      "messageMinLength": "Message must be at least 10 characters",
+      "messageMaxLength": "Message must not exceed 500 characters"
+    }
+  },
+  "WaitlistPage": {
+    "title": "Waitlist",
+    "description": "Get early access to new stamp templates and features",
+    "subtitle": "Be the first to know about new templates and features",
+    "form": {
+      "title": "Join Our Waitlist",
+      "description": "We'll notify you when we add new stamp templates, formats, or tools.",
+      "email": "Email",
+      "subscribe": "Subscribe",
+      "subscribing": "Subscribing...",
+      "success": "Subscribed successfully",
+      "fail": "Failed to subscribe",
+      "emailValidation": "Please enter a valid email address"
+    }
+  },
+  "Newsletter": {
+    "title": "Newsletter",
+    "subtitle": "Join the community",
+    "description": "Subscribe to our newsletter for the latest news and updates",
+    "form": {
+      "email": "Email",
+      "subscribe": "Subscribe",
+      "subscribing": "Subscribing...",
+      "success": "Subscribed successfully",
+      "fail": "Failed to subscribe",
+      "emailValidation": "Please enter a valid email address"
+    }
+  },
+  "AuthPage": {
+    "login": {
+      "title": "Login",
+      "welcomeBack": "Welcome back",
+      "email": "Email",
+      "password": "Password",
+      "signIn": "Sign In",
+      "signUpHint": "Don't have an account? Sign up",
+      "forgotPassword": "Forgot Password?",
+      "signInWithGoogle": "Sign In with Google",
+      "signInWithGitHub": "Sign In with GitHub",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "or": "Or continue with",
+      "emailRequired": "Please enter your email",
+      "passwordRequired": "Please enter your password",
+      "captchaInvalid": "Captcha verification failed",
+      "captchaError": "Captcha verification error"
+    },
+    "register": {
+      "title": "Register",
+      "createAccount": "Create an account",
+      "name": "Name",
+      "email": "Email",
+      "password": "Password",
+      "signUp": "Sign Up",
+      "signInHint": "Already have an account? Sign in",
+      "checkEmail": "Please check your email inbox",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "nameRequired": "Please enter your name",
+      "emailRequired": "Please enter your email",
+      "passwordRequired": "Please enter your password",
+      "captchaInvalid": "Captcha verification failed",
+      "captchaError": "Captcha verification error"
+    },
+    "forgotPassword": {
+      "title": "Forgot Password",
+      "email": "Email",
+      "send": "Send reset link",
+      "backToLogin": "Back to login",
+      "checkEmail": "Please check your email inbox",
+      "emailRequired": "Please enter your email"
+    },
+    "resetPassword": {
+      "title": "Reset Password",
+      "password": "Password",
+      "reset": "Reset password",
+      "backToLogin": "Back to login",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "minLength": "Password must be at least 8 characters"
+    },
+    "error": {
+      "title": "Oops! Something went wrong!",
+      "tryAgain": "Please try again.",
+      "backToLogin": "Back to login",
+      "checkEmail": "Please check your email inbox"
+    },
+    "common": {
+      "termsOfService": "Terms of Service",
+      "privacyPolicy": "Privacy Policy",
+      "byClickingContinue": "By clicking continue, you agree to our ",
+      "and": " and "
+    }
+  },
+  "BlogPage": {
+    "title": "Blog",
+    "description": "Tips and guides for designing stamps — templates, formats, and how-tos",
+    "subtitle": "Tips and guides for stamp design",
+    "author": "Author",
+    "categories": "Categories",
+    "tableOfContents": "Table of Contents",
+    "readTime": "{minutes} min read",
+    "all": "All",
+    "noPostsFound": "No posts found",
+    "allPosts": "All Posts",
+    "morePosts": "More Posts"
+  },
+  "DocsPage": {
+    "toc": "Table of Contents",
+    "search": "Search docs",
+    "lastUpdate": "Last updated on",
+    "searchNoResult": "No results",
+    "previousPage": "Previous",
+    "nextPage": "Next",
+    "chooseLanguage": "Select language",
+    "title": "EditStamp Docs",
+    "homepage": "Homepage"
+  },
+  "PremiumContent": {
+    "title": "Unlock Premium Content",
+    "description": "Subscribe to our Pro plan to access all premium content and exclusive content.",
+    "upgradeCta": "Upgrade Now",
+    "benefit1": "All premium content",
+    "benefit2": "Exclusive content",
+    "benefit3": "Cancel anytime",
+    "signIn": "Sign In",
+    "loginRequired": "Sign in to continue reading",
+    "loginDescription": "This is premium content. Sign in to your account to access the full content.",
+    "checkingAccess": "Checking access...",
+    "loadingContent": "Loading full content..."
+  },
+  "Marketing": {
+    "navbar": {
+      "home": {
+        "title": "Home"
+      },
+      "features": {
+        "title": "Features"
+      },
+      "pricing": {
+        "title": "Pricing"
+      },
+      "blog": {
+        "title": "Blog"
+      },
+      "docs": {
+        "title": "Docs"
+      },
+      "ai": {
+        "title": "AI Tools",
+        "items": {
+          "text": {
+            "title": "AI Text",
+            "description": "Show how to use AI to write stunning text"
+          },
+          "image": {
+            "title": "AI Image",
+            "description": "Show how to use AI to generate beautiful images"
+          },
+          "chat": {
+            "title": "AI Chat",
+            "description": "Show how to use AI to chat with your customers"
+          },
+          "video": {
+            "title": "AI Video",
+            "description": "Show how to use AI to generate amazing videos"
+          },
+          "audio": {
+            "title": "AI Audio",
+            "description": "Show how to use AI to generate wonderful audio"
+          }
+        }
+      },
+      "pages": {
+        "title": "Pages",
+        "items": {
+          "about": {
+            "title": "About",
+            "description": "Learn more about EditStamp — the online stamp maker"
+          },
+          "contact": {
+            "title": "Contact",
+            "description": "Get help with stamp design, export, or feedback"
+          },
+          "waitlist": {
+            "title": "Waitlist",
+            "description": "Get notified about new templates and features"
+          },
+          "changelog": {
+            "title": "Changelog",
+            "description": "Latest updates to EditStamp"
+          },
+          "roadmap": {
+            "title": "Roadmap",
+            "description": "Explore our future plans and upcoming features"
+          },
+          "cookiePolicy": {
+            "title": "Cookie Policy",
+            "description": "How EditStamp uses cookies on this site"
+          },
+          "privacyPolicy": {
+            "title": "Privacy Policy",
+            "description": "How we protect your data when you use EditStamp"
+          },
+          "termsOfService": {
+            "title": "Terms of Service",
+            "description": "Terms for using the EditStamp stamp maker service"
+          }
+        }
+      },
+      "blocks": {
+        "title": "Blocks",
+        "items": {
+          "magicui": {
+            "title": "MagicUI Blocks"
+          },
+          "hero-section": {
+            "title": "Hero Blocks"
+          },
+          "logo-cloud": {
+            "title": "Logo Cloud Blocks"
+          },
+          "integrations": {
+            "title": "Integrations Blocks"
+          },
+          "features": {
+            "title": "Features Blocks"
+          },
+          "content": {
+            "title": "Content Blocks"
+          },
+          "stats": {
+            "title": "Stats Blocks"
+          },
+          "team": {
+            "title": "Team Blocks"
+          },
+          "testimonials": {
+            "title": "Testimonials Blocks"
+          },
+          "callToAction": {
+            "title": "Call to Action Blocks"
+          },
+          "footer": {
+            "title": "Footer Blocks"
+          },
+          "pricing": {
+            "title": "Pricing Blocks"
+          },
+          "comparator": {
+            "title": "Comparator Blocks"
+          },
+          "faq": {
+            "title": "FAQ Blocks"
+          },
+          "login": {
+            "title": "Login Blocks"
+          },
+          "signup": {
+            "title": "Signup Blocks"
+          },
+          "forgot-password": {
+            "title": "Forgot Password Blocks"
+          },
+          "contact": {
+            "title": "Contact Blocks"
+          }
+        }
+      }
+    },
+    "footer": {
+      "tagline": "Design custom stamps instantly — no design skills needed",
+      "product": {
+        "title": "Product",
+        "items": {
+          "features": "Features",
+          "pricing": "Pricing",
+          "faq": "FAQ"
+        }
+      },
+      "resources": {
+        "title": "Resources",
+        "items": {
+          "blog": "Blog",
+          "docs": "Documentation",
+          "changelog": "Changelog",
+          "roadmap": "Roadmap"
+        }
+      },
+      "company": {
+        "title": "Company",
+        "items": {
+          "about": "About",
+          "contact": "Contact",
+          "waitlist": "Waitlist"
+        }
+      },
+      "legal": {
+        "title": "Legal",
+        "items": {
+          "cookiePolicy": "Cookie Policy",
+          "privacyPolicy": "Privacy Policy",
+          "termsOfService": "Terms of Service"
+        }
+      }
+    },
+    "avatar": {
+      "dashboard": "Dashboard",
+      "billing": "Billing",
+      "credits": "Credits",
+      "settings": "Settings"
+    }
+  },
+  "Dashboard": {
+    "dashboard": {
+      "title": "Dashboard"
+    },
+    "admin": {
+      "title": "Admin",
+      "users": {
+        "title": "Users",
+        "fakeData": "Note: Faked data for demonstration, some features are disabled",
+        "error": "Failed to get users",
+        "search": "Search users...",
+        "columns": {
+          "columns": "Columns",
+          "name": "Name",
+          "email": "Email",
+          "role": "Role",
+          "createdAt": "Created At",
+          "customerId": "Customer ID",
+          "status": "Status",
+          "banReason": "Ban Reason",
+          "banExpires": "Ban Expires"
+        },
+        "admin": "Admin",
+        "user": "User",
+        "email": {
+          "verified": "Email Verified",
+          "unverified": "Email Unverified"
+        },
+        "emailCopied": "Email copied to clipboard",
+        "banned": "Banned",
+        "active": "Active",
+        "joined": "Joined at",
+        "updated": "Updated at",
+        "ban": {
+          "reason": "Ban Reason",
+          "reasonPlaceholder": "Enter the reason for banning this user",
+          "defaultReason": "Spamming",
+          "never": "Never",
+          "expires": "Ban Expires",
+          "selectDate": "Select Date",
+          "button": "Ban User",
+          "success": "User has been banned",
+          "error": "Failed to ban user"
+        },
+        "unban": {
+          "button": "Unban User",
+          "success": "User has been unbanned",
+          "error": "Failed to unban user"
+        },
+        "close": "Close"
+      }
+    },
+    "settings": {
+      "title": "Settings",
+      "profile": {
+        "title": "Profile",
+        "description": "Manage your account information",
+        "avatar": {
+          "title": "Avatar",
+          "description": "Click upload button to upload a custom one",
+          "recommendation": "An avatar is optional but strongly recommended",
+          "uploading": "Uploading...",
+          "uploadAvatar": "Upload Avatar",
+          "success": "Avatar updated successfully",
+          "fail": "Failed to update avatar"
+        },
+        "name": {
+          "title": "Name",
+          "description": "Please enter your display name",
+          "placeholder": "Enter your name",
+          "minLength": "Please use 3 characters at minimum",
+          "maxLength": "Please use 30 characters at maximum",
+          "hint": "Please use 3-30 characters for your name",
+          "success": "Name updated successfully",
+          "fail": "Failed to update name",
+          "saving": "Saving...",
+          "save": "Save"
+        }
+      },
+      "billing": {
+        "title": "Billing",
+        "description": "Manage your subscription and billing details",
+        "status": {
+          "active": "Active",
+          "trial": "Trial",
+          "free": "Free",
+          "lifetime": "Lifetime"
+        },
+        "interval": {
+          "month": "month",
+          "year": "year",
+          "oneTime": "one-time"
+        },
+        "currentPlan": {
+          "title": "Current Plan",
+          "description": "Your current plan details",
+          "noPlan": "You have no active plan"
+        },
+        "CustomerPortalButton": {
+          "loading": "Loading...",
+          "createCustomerPortalFailed": "Failed to open Stripe customer portal"
+        },
+        "price": "Price:",
+        "periodStartDate": "Period start date:",
+        "periodEndDate": "Period end date:",
+        "trialEnds": "Trial ends:",
+        "freePlanMessage": "You are currently on the free plan with limited features",
+        "lifetimeMessage": "You have lifetime access to all premium features",
+        "manageSubscription": "Manage Subscription and Billing",
+        "manageBilling": "Manage Billing",
+        "upgradePlan": "Upgrade Plan",
+        "retry": "Retry",
+        "errorMessage": "Failed to get data",
+        "paymentSuccess": "Payment success"
+      },
+      "payment": {
+        "processing": {
+          "title": "Processing Payment",
+          "description": "Please wait while we confirm your payment..."
+        },
+        "success": {
+          "title": "Payment Success",
+          "description": "Redirecting automatically..."
+        },
+        "failed": {
+          "title": "Payment Failed",
+          "description": "There was an issue processing your payment."
+        },
+        "timeout": {
+          "title": "Processing Timeout",
+          "description": "Payment processing is taking longer than expected."
+        },
+        "retry": "Retry"
+      },
+      "credits": {
+        "title": "Credits",
+        "description": "Manage your credit transactions",
+        "tabs": {
+          "balance": "Balance",
+          "transactions": "Transactions"
+        },
+        "balance": {
+          "title": "Credit Balance",
+          "description": "Your credit balance",
+          "credits": "Credits",
+          "creditsDescription": "You have {credits} credits",
+          "creditsExpired": "Credits expired",
+          "creditsAdded": "Credits have been added to your account",
+          "viewTransactions": "View Credit Transactions",
+          "retry": "Retry",
+          "expiringCredits": "{credits} credits expiring in the next {days} days"
+        },
+        "packages": {
+          "title": "Credit Packages",
+          "description": "Purchase additional credits to use our services",
+          "purchase": "Purchase",
+          "processing": "Processing...",
+          "popular": "Popular",
+          "completePurchase": "Complete Your Purchase",
+          "failedToFetchCredits": "Failed to fetch credits",
+          "failedToCreatePaymentIntent": "Failed to create payment intent",
+          "failedToInitiatePayment": "Failed to initiate payment",
+          "cancel": "Cancel",
+          "purchaseFailed": "Purchase credits failed",
+          "checkoutFailed": "Failed to create checkout session",
+          "loading": "Loading...",
+          "pay": "Pay"
+        },
+        "transactions": {
+          "title": "Credit Transactions",
+          "error": "Failed to get credit transactions",
+          "search": "Search credit transactions...",
+          "paymentIdCopied": "Payment ID copied to clipboard",
+          "columns": {
+            "columns": "Columns",
+            "id": "ID",
+            "type": "Type",
+            "description": "Description",
+            "amount": "Amount",
+            "remainingAmount": "Remaining Amount",
+            "paymentId": "Payment ID",
+            "expirationDate": "Expiration Date",
+            "expirationDateProcessedAt": "Expiration Date Processed At",
+            "createdAt": "Created At",
+            "updatedAt": "Updated At"
+          },
+          "types": {
+            "MONTHLY_REFRESH": "Monthly Refresh",
+            "REGISTER_GIFT": "Register Gift",
+            "PURCHASE": "Purchased Credits",
+            "USAGE": "Consumed Credits",
+            "EXPIRE": "Expired Credits",
+            "SUBSCRIPTION_RENEWAL": "Subscription Renewal",
+            "LIFETIME_MONTHLY": "Lifetime Monthly"
+          },
+          "detailViewer": {
+            "title": "Credit Transaction Detail",
+            "close": "Close"
+          },
+          "expired": "Expired",
+          "never": "Never"
+        }
+      },
+      "notification": {
+        "title": "Notification",
+        "description": "Manage your notification preferences",
+        "newsletter": {
+          "title": "Newsletter Subscription",
+          "description": "Manage your newsletter subscription preferences",
+          "label": "Subscribe to newsletter",
+          "hint": "You can change your subscription preferences at any time",
+          "emailRequired": "Email is required to subscribe to the newsletter",
+          "subscribeSuccess": "Successfully subscribed to the newsletter",
+          "subscribeFail": "Failed to subscribe to the newsletter",
+          "unsubscribeSuccess": "Successfully unsubscribed from the newsletter",
+          "unsubscribeFail": "Failed to unsubscribe from the newsletter",
+          "error": "An error occurred while updating your subscription"
+        }
+      },
+      "security": {
+        "title": "Security",
+        "description": "Manage your security settings",
+        "updatePassword": {
+          "title": "Change Password",
+          "description": "Enter your current password and a new password",
+          "currentPassword": "Current Password",
+          "currentRequired": "Current password is required",
+          "newPassword": "New Password",
+          "newMinLength": "Password must be at least 8 characters",
+          "hint": "Please use at least 8 characters for password",
+          "showPassword": "Show password",
+          "hidePassword": "Hide password",
+          "success": "Password updated successfully",
+          "fail": "Failed to update password",
+          "saving": "Saving...",
+          "save": "Save"
+        },
+        "resetPassword": {
+          "title": "Reset Password",
+          "description": "Reset password to enable email login",
+          "info": "Resetting your password will allow you to sign in using your email and password in addition to your social login methods. You will receive an email with instructions to reset your password",
+          "button": "Reset Password"
+        },
+        "deleteAccount": {
+          "title": "Delete Account",
+          "description": "Permanently remove your account and all of its contents",
+          "warning": "This action is not reversible, so please continue with caution",
+          "button": "Delete Account",
+          "confirmTitle": "Delete Account",
+          "confirmDescription": "Are you sure you want to delete your account? This action cannot be undone.",
+          "confirm": "Delete",
+          "cancel": "Cancel",
+          "deleting": "Deleting...",
+          "success": "Account deleted successfully",
+          "fail": "Failed to delete account"
+        }
+      }
+    },
+    "upgrade": {
+      "title": "Upgrade",
+      "description": "Upgrade to Pro to access all features",
+      "button": "Upgrade"
+    }
+  },
+  "Mail": {
+    "common": {
+      "team": "{name} Team",
+      "copyright": "©️ {year} All Rights Reserved."
+    },
+    "verifyEmail": {
+      "title": "Hi, {name}.",
+      "body": "Please click the link below to verify your email address.",
+      "confirmEmail": "Confirm email",
+      "subject": "Verify your email"
+    },
+    "forgotPassword": {
+      "title": "Hi, {name}.",
+      "body": "Please click the link below to reset your password.",
+      "resetPassword": "Reset password",
+      "subject": "Reset your password"
+    },
+    "subscribeNewsletter": {
+      "body": "Thank you for subscribing to the newsletter. We will keep you updated with the latest news and updates.",
+      "subject": "Thanks for subscribing"
+    },
+    "contactMessage": {
+      "name": "Name: {name}",
+      "email": "Email: {email}",
+      "message": "Message: {message}",
+      "subject": "Contact Message from Website"
+    }
+  },
+  "HomePage": {
+    "title": "EditStamp – Online Stamp Maker",
+    "description": "Create your own rubber stamp, company seal, or custom design in minutes at EditStamp. No design skills needed, no software to download. Quick, easy, and professional.",
+    "hero": {
+      "title": "Online Stamp Maker – Design Custom Stamps Instantly",
+      "description": "Need a stamp for your business, personal use, or something more official? At EditStamp, you can create your own rubber stamp, company seal, or custom design in just a few minutes — no design skills needed, no software to download. Our platform works like a powerful yet easy-to-use stamp maker, designed for everyone.",
+      "introduction": "EditStamp – Online Stamp Maker",
+      "primary": "Create Your Stamp",
+      "secondary": "See Templates"
+    },
+    "logocloud": {
+      "title": "Trusted by professionals worldwide"
+    },
+    "integration": {
+      "title": "What Is a Stamp Creator?",
+      "subtitle": "Design custom stamps in your browser",
+      "description": "A stamp creator is an online tool that lets you design and preview custom stamps directly in your browser — no advanced design software needed. Instead of learning programs like Photoshop or Illustrator, you can simply choose a layout, type your text, add a logo, and see your design come to life in real time. Most stamp creators support multiple formats like SVG, PNG, EPS, or PDF, making them ideal for both digital use and professional production.",
+      "learnMore": "Learn More",
+      "items": {
+        "item-1": {
+          "title": "Design in Your Browser",
+          "description": "Create and preview stamps in real time — no downloads or installs required."
+        },
+        "item-2": {
+          "title": "No Photoshop Needed",
+          "description": "Choose a layout, add text and logo, and export — no design experience required."
+        },
+        "item-3": {
+          "title": "Multiple Export Formats",
+          "description": "Export as SVG, PNG, EPS, or PDF for digital use or professional production."
+        },
+        "item-4": {
+          "title": "Company Seals & More",
+          "description": "Make company seals, notary stamps, address stamps, or custom artwork."
+        },
+        "item-5": {
+          "title": "Customize Body & Color",
+          "description": "Choose stamp body, output color (black, red, blue), and preview on paper."
+        },
+        "item-6": {
+          "title": "Preview Before Export",
+          "description": "See how your stamp will look before you download the final design."
+        }
+      }
+    },
+    "integration2": {
+      "title": "What Is a Stamp Generator?",
+      "description": "A stamp generator is a simplified version of a stamp design tool — select a template, fill in your details, and get a downloadable stamp layout instantly. No design work needed. Exported files can be used with professional manufacturers to make physical rubber stamps, seal makers, embossers, or traditional handle stamps. If you need a fast solution without the learning curve, a stamp generator is the perfect fit.",
+      "primaryButton": "Try EditStamp",
+      "secondaryButton": "Browse Templates"
+    },
+    "features": {
+      "title": "Simple Tools, Powerful Results",
+      "subtitle": "We've made the process super straightforward",
+      "description": "Our online rubber stamp creator is made for everyone. Whether you're a freelancer who needs a quick signature stamp, a small business owner looking to add a logo to your documents, or someone preparing a notary or wedding layout — we've got a wide selection of ready-to-edit stamp templates waiting for you.",
+      "items": {
+        "item-1": {
+          "title": "Pick a Template",
+          "description": "Choose from round, rectangular, or triangle shapes — all available. Browse our template gallery and start from a design that fits your need."
+        },
+        "item-2": {
+          "title": "Add Your Text & Logo",
+          "description": "Add your text, logo, or details right in your browser. Everything is editable; save your work and come back later if you need to pause."
+        },
+        "item-3": {
+          "title": "Download in Your Format",
+          "description": "Export your design as PNG (high-res, transparent), SVG (for engraving or resizing), PDF (for formal docs), or DOCX (ready for Word). Done!"
+        },
+        "item-4": {
+          "title": "No Software to Download",
+          "description": "Everything runs in your browser. No installs, no learning curve — just create and download."
+        }
+      }
+    },
+    "features2": {
+      "title": "Export in the Format You Need",
+      "subtitle": "One design, multiple outputs",
+      "description": "You can export your design in the format that works best for your use case.",
+      "feature-1": "PNG – high-res with transparent background",
+      "feature-2": "SVG – perfect for engraving or resizing",
+      "feature-3": "PDF – great for formal docs",
+      "feature-4": "DOCX – ready to drop into Word"
+    },
+    "features3": {
+      "title": "Why People Are Switching to EditStamp",
+      "subtitle": "Simple pricing, no gimmicks",
+      "description": "Unlike other platforms that charge different fees depending on file types or make you jump through hoops just to download, EditStamp keeps it simple — one flat price for everything.",
+      "items": {
+        "item-1": {
+          "title": "One Flat Price",
+          "description": "No extra fees by file type. One price for all formats and tools."
+        },
+        "item-2": {
+          "title": "No Gimmicks, No Upsells",
+          "description": "What you see is what you get. No hidden charges or upgrade pressure."
+        },
+        "item-3": {
+          "title": "Lowest in the Industry",
+          "description": "Our pricing is among the lowest — full access to every format, template, and tool."
+        },
+        "item-4": {
+          "title": "Full Access",
+          "description": "Every file format, every template, every tool — all for one ultra-low price."
+        },
+        "item-5": {
+          "title": "Quick & Easy",
+          "description": "Create your stamp in minutes. Your perfect stamp is just a few clicks away."
+        },
+        "item-6": {
+          "title": "Save & Resume",
+          "description": "Save your work and come back later. No need to finish in one sitting."
+        }
+      }
+    },
+    "pricing": {
+      "title": "Pricing",
+      "subtitle": "Pricing",
+      "description": "Choose the plan that works best for you"
+    },
+    "faqs": {
+      "title": "FAQ",
+      "subtitle": "Frequently Asked Questions",
+      "items": {
+        "item-1": {
+          "question": "Do you offer a free trial?",
+          "answer": "Yes, we offer a 7-day free trial."
+        },
+        "item-2": {
+          "question": "How do I cancel my subscription?",
+          "answer": "You can cancel your subscription by visiting the billing page."
+        },
+        "item-3": {
+          "question": "Can I change my plan?",
+          "answer": "Yes, you can change your plan at any time by visiting the billing page."
+        },
+        "item-4": {
+          "question": "What is the refund policy?",
+          "answer": "We offer a 30-day money-back guarantee if you are not happy with our product."
+        },
+        "item-5": {
+          "question": "Can't find what you're looking for?",
+          "answer": "Please contact our customer support team at support@mksaas.com"
+        }
+      }
+    },
+    "testimonials": {
+      "title": "What Our Users Say",
+      "subtitle": "People love designing stamps with EditStamp",
+      "items": {
+        "item-1": {
+          "name": "Sarah M.",
+          "role": "Freelancer",
+          "image": "https://randomuser.me/api/portraits/women/1.jpg",
+          "quote": "I needed a signature stamp in a hurry. EditStamp had a template ready — I edited the text and downloaded the SVG in under five minutes. No software, no hassle."
+        },
+        "item-2": {
+          "name": "James L.",
+          "role": "Small Business Owner",
+          "image": "https://randomuser.me/api/portraits/men/6.jpg",
+          "quote": "We use EditStamp for our company seal and address stamp. One low price for all formats. Finally, no surprise fees when I need a PDF and an SVG."
+        },
+        "item-3": {
+          "name": "Elena K.",
+          "role": "Notary",
+          "image": "https://randomuser.me/api/portraits/women/7.jpg",
+          "quote": "The notary layout was exactly what I needed. I customized the text, exported as PDF for our printer, and got my physical stamp in a week. Simple and professional."
+        },
+        "item-4": {
+          "name": "Mike T.",
+          "role": "Designer",
+          "image": "https://randomuser.me/api/portraits/men/8.jpg",
+          "quote": "I've tried other stamp makers — most lock formats behind paywalls. EditStamp gives you everything for one price. That's why I switched."
+        },
+        "item-5": {
+          "name": "Anna R.",
+          "role": "Wedding Planner",
+          "image": "https://randomuser.me/api/portraits/women/4.jpg",
+          "quote": "We used EditStamp for our wedding seal and thank-you stamps. The templates were beautiful and the export options made it easy to send to our printer."
+        },
+        "item-6": {
+          "name": "David C.",
+          "role": "Office Manager",
+          "image": "https://randomuser.me/api/portraits/men/2.jpg",
+          "quote": "No design skills needed — that's true. I picked a round template, added our logo and text, and had a professional stamp design in minutes. Recommend it."
+        },
+        "item-7": {
+          "name": "Zeki",
+          "role": "Founder of ChatExtend",
+          "image": "https://randomuser.me/api/portraits/men/5.jpg",
+          "quote": "EditStamp is the perfect fusion of simplicity and versatility — create company seals or personal stamps without any design software."
+        },
+        "item-8": {
+          "name": "Joseph K.",
+          "role": "Fullstack Developer",
+          "image": "https://randomuser.me/api/portraits/men/9.jpg",
+          "quote": "I use EditStamp for client deliverables. SVG for web, PNG for presentations, PDF for print — one design, all formats. Saves me a lot of time."
+        },
+        "item-9": {
+          "name": "Khatab W.",
+          "role": "MerakiUI Creator",
+          "image": "https://randomuser.me/api/portraits/men/10.jpg",
+          "quote": "Clean interface, no bloat. You get in, design your stamp, and download. Exactly what an online stamp maker should be."
+        },
+        "item-10": {
+          "name": "Rodrigo A.",
+          "role": "TailwindAwesome Creator",
+          "image": "https://randomuser.me/api/portraits/men/11.jpg",
+          "quote": "I love EditStamp. Well-structured templates, simple to use. My perfect stamp was literally a few clicks away."
+        },
+        "item-11": {
+          "name": "Eric A.",
+          "role": "Google DevExpert",
+          "image": "https://randomuser.me/api/portraits/men/12.jpg",
+          "quote": "EditStamp is the perfect solution for anyone who wants a professional stamp design without any design experience."
+        },
+        "item-12": {
+          "name": "Roland T.",
+          "role": "Software Engineer",
+          "image": "https://randomuser.me/api/portraits/men/13.jpg",
+          "quote": "EditStamp is so well designed that even with minimal experience you can create a professional stamp. Your perfect stamp is just a few clicks away."
+        }
+      }
+    },
+    "stats": {
+      "title": "Why EditStamp",
+      "subtitle": "Simple, fast, affordable",
+      "description": "One flat price. Every format. No hidden fees. Create your stamp in minutes.",
+      "items": {
+        "item-1": {
+          "title": "One Low Price"
+        },
+        "item-2": {
+          "title": "All Formats Included"
+        },
+        "item-3": {
+          "title": "No Software to Download"
+        }
+      }
+    },
+    "calltoaction": {
+      "title": "Ready to create your own stamp in minutes?",
+      "description": "Head to EditStamp and give it a try — your perfect stamp is just a few clicks away.",
+      "primaryButton": "Create Your Stamp",
+      "secondaryButton": "Browse Templates"
+    }
+  },
+  "AITextPage": {
+    "title": "AI Text Demo",
+    "description": "Analyze web content with AI to extract key information, features, and insights",
+    "content": "Web Content Analyzer",
+    "subtitle": "Enter a website URL to get AI-powered analysis of its content",
+    "analyzer": {
+      "title": "Web Content Analyzer",
+      "description": "Analyze any website content using AI to extract structured information",
+      "placeholder": "Enter website URL (e.g., https://example.com)",
+      "button": "Analyze Website",
+      "loading": {
+        "scraping": "Scraping website content...",
+        "analyzing": "Analyzing content with AI..."
+      },
+      "results": {
+        "title": "Analysis Results",
+        "newAnalysis": "Analyze Another Website",
+        "sections": {
+          "title": "Title",
+          "description": "Description",
+          "introduction": "Introduction",
+          "features": "Features",
+          "pricing": "Pricing",
+          "useCases": "Use Cases",
+          "screenshot": "Website Screenshot"
+        }
+      },
+      "errors": {
+        "invalidUrl": "Please enter a valid URL starting with http:// or https://",
+        "analysisError": "Failed to analyze website. Please try again.",
+        "networkError": "Network error. Please check your connection and try again.",
+        "insufficientCredits": "Insufficient credits. Please purchase more credits to continue."
+      }
+    },
+    "features": {
+      "scraping": {
+        "title": "Smart Web Scraping",
+        "description": "Advanced web scraping technology extracts clean, structured content from any website"
+      },
+      "analysis": {
+        "title": "AI-Powered Analysis",
+        "description": "Intelligent AI analysis extracts key insights, features, and structured information"
+      },
+      "results": {
+        "title": "Structured Results",
+        "description": "Get organized, easy-to-read results with clear sections and actionable insights"
+      }
+    }
+  },
+  "AIImagePage": {
+    "title": "AI Image",
+    "description": "EditStamp helps you create and edit content professionally and efficiently"
+  },
+  "AIChatPage": {
+    "title": "AI Chat",
+    "description": "EditStamp helps you create and edit content professionally and efficiently"
+  },
+  "AIVideoPage": {
+    "title": "AI Video",
+    "description": "EditStamp helps you create and edit content professionally and efficiently"
+  },
+  "AIAudioPage": {
+    "title": "AI Audio",
+    "description": "EditStamp helps you create and edit content professionally and efficiently"
+  }
+}

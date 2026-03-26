@@ -1,0 +1,16 @@
+{
+  "name": "MSR Certification",
+  "category": "Custom Stamps",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Outer", "width": 72, "height": 60, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "rect", "name": "Inner", "width": 66, "height": 54, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Name", "text": "MSR (Wales)", "hPos": 50, "vPos": 32, "rotation": 0, "fontSize": 16, "fontFamily": "Georgia", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Sub", "text": "Certification", "hPos": 50, "vPos": 40, "rotation": 0, "fontSize": 12, "fontFamily": "Georgia", "bold": false, "italic": true },
+    { "type": "straight-text", "name": "Line", "text": "————————————", "hPos": 50, "vPos": 48, "rotation": 0, "fontSize": 8, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Confirm", "text": "I confirm this is a true", "hPos": 50, "vPos": 55, "rotation": 0, "fontSize": 9, "fontFamily": "Georgia", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Copy", "text": "copy of the original", "hPos": 50, "vPos": 61, "rotation": 0, "fontSize": 9, "fontFamily": "Georgia", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Adviser", "text": "Adviser — John Johnson", "hPos": 50, "vPos": 70, "rotation": 0, "fontSize": 10, "fontFamily": "Georgia", "bold": true, "italic": false }
+  ]
+}

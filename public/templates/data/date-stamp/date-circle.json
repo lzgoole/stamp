@@ -1,0 +1,12 @@
+{
+  "name": "Date Circle",
+  "category": "Date Stamp",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 92, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 85, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Top", "text": "Stamp Maker", "radius": 74, "spacing": 75, "startPoint": 0, "fontSize": 13, "fontFamily": "Georgia", "bold": false, "italic": true, "reverse": false },
+    { "type": "straight-text", "name": "Date", "text": "Date:________", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 16, "fontFamily": "Courier New", "bold": false, "italic": false }
+  ]
+}

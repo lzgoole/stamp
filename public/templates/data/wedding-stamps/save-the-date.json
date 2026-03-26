@@ -1,0 +1,12 @@
+{
+  "name": "Save the Date",
+  "category": "Wedding Stamps",
+  "color": "#be123c",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 92, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "text", "name": "Top", "text": "SAVE THE DATE", "radius": 78, "spacing": 80, "startPoint": 0, "fontSize": 16, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "straight-text", "name": "Names", "text": "J & J", "hPos": 50, "vPos": 46, "rotation": 0, "fontSize": 32, "fontFamily": "Georgia", "bold": false, "italic": true },
+    { "type": "straight-text", "name": "Date", "text": "12.25.2024", "hPos": 50, "vPos": 60, "rotation": 0, "fontSize": 14, "fontFamily": "Courier New", "bold": false, "italic": false }
+  ]
+}

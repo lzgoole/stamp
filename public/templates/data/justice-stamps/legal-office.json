@@ -1,0 +1,12 @@
+{
+  "name": "Legal Office",
+  "category": "Justice Stamps",
+  "color": "#111827",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 94, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "text", "name": "Firm", "text": "LAW OFFICES OF SMITH", "radius": 80, "spacing": 90, "startPoint": 0, "fontSize": 13, "fontFamily": "Times New Roman", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Sub", "text": "ATTORNEYS AT LAW", "radius": 80, "spacing": 75, "startPoint": 0, "fontSize": 12, "fontFamily": "Times New Roman", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Est", "text": "EST. 1990", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 16, "fontFamily": "Georgia", "bold": true, "italic": false }
+  ]
+}

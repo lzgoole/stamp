@@ -1,0 +1,13 @@
+{
+  "name": "Chinese Name",
+  "category": "Chinese Seal",
+  "color": "#be123c",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Border", "radius": 85, "strokeWidth": 5, "lineBreak": 0 },
+    { "type": "straight-text", "name": "C1", "text": "印", "hPos": 42, "vPos": 42, "rotation": 0, "fontSize": 48, "fontFamily": "Georgia", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "C2", "text": "章", "hPos": 58, "vPos": 42, "rotation": 0, "fontSize": 48, "fontFamily": "Georgia", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "C3", "text": "之", "hPos": 42, "vPos": 60, "rotation": 0, "fontSize": 48, "fontFamily": "Georgia", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "C4", "text": "宝", "hPos": 58, "vPos": 60, "rotation": 0, "fontSize": 48, "fontFamily": "Georgia", "bold": true, "italic": false }
+  ]
+}

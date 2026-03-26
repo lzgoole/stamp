@@ -1,0 +1,18 @@
+{
+  "name": "EditStamp Address",
+  "category": "Address Stamp",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Outer", "width": 78, "height": 75, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "rect", "name": "Inner", "width": 72, "height": 69, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Name", "text": "EditStamp", "hPos": 50, "vPos": 24, "rotation": 0, "fontSize": 20, "fontFamily": "Georgia", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "A1", "text": "Address: Miele Center", "hPos": 50, "vPos": 32, "rotation": 0, "fontSize": 8, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "A2", "text": "P.O Box 123 -45678,", "hPos": 50, "vPos": 38, "rotation": 0, "fontSize": 9, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "A3", "text": "MBITA- TERRA", "hPos": 50, "vPos": 44, "rotation": 0, "fontSize": 10, "fontFamily": "Arial", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "Ph", "text": "Telephone: +12345678934", "hPos": 50, "vPos": 52, "rotation": 0, "fontSize": 8, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Em", "text": "E-mail: support@editstamp.com", "hPos": 50, "vPos": 58, "rotation": 0, "fontSize": 8, "fontFamily": "Georgia", "bold": false, "italic": true },
+    { "type": "straight-text", "name": "Date", "text": "Date:............................................", "hPos": 50, "vPos": 68, "rotation": 0, "fontSize": 8, "fontFamily": "Courier New", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Sign", "text": "Sign:............................................", "hPos": 50, "vPos": 76, "rotation": 0, "fontSize": 8, "fontFamily": "Courier New", "bold": false, "italic": false }
+  ]
+}

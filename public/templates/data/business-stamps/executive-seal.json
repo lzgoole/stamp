@@ -1,0 +1,13 @@
+{
+  "name": "Executive Seal",
+  "category": "Business Stamps",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 96, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 85, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "text", "name": "Company", "text": "ENTERPRISE SOLUTIONS", "radius": 76, "spacing": 90, "startPoint": 0, "fontSize": 14, "fontFamily": "Verdana", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Dept", "text": "MANAGEMENT DIVISION", "radius": 76, "spacing": 85, "startPoint": 0, "fontSize": 11, "fontFamily": "Verdana", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Title", "text": "CEO", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 32, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

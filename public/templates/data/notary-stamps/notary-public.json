@@ -1,0 +1,14 @@
+{
+  "name": "Notary Public",
+  "category": "Notary Stamps",
+  "color": "#111827",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Border", "radius": 95, "strokeWidth": 5, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 82, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "JOHN DOE", "radius": 72, "spacing": 75, "startPoint": 0, "fontSize": 16, "fontFamily": "Times New Roman", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Title", "text": "NOTARY PUBLIC", "radius": 72, "spacing": 70, "startPoint": 0, "fontSize": 14, "fontFamily": "Times New Roman", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "State1", "text": "STATE OF", "hPos": 50, "vPos": 46, "rotation": 0, "fontSize": 12, "fontFamily": "Times New Roman", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "State2", "text": "NEW YORK", "hPos": 50, "vPos": 55, "rotation": 0, "fontSize": 14, "fontFamily": "Times New Roman", "bold": true, "italic": false }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Corporate Circle",
+  "category": "Company Seals",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 95, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 88, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "YOUR COMPANY NAME", "radius": 78, "spacing": 85, "startPoint": 0, "fontSize": 16, "fontFamily": "Times New Roman", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Est", "text": "EST. 2024", "radius": 78, "spacing": 55, "startPoint": 0, "fontSize": 12, "fontFamily": "Times New Roman", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Star", "text": "★", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 48, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

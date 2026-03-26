@@ -1,0 +1,12 @@
+{
+  "name": "Chinese Company",
+  "category": "Chinese Seal",
+  "color": "#be123c",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 95, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "中华人民共和国", "radius": 80, "spacing": 85, "startPoint": 0, "fontSize": 18, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "straight-text", "name": "Star", "text": "★", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 42, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "text", "name": "Sub", "text": "公章专用", "radius": 80, "spacing": 50, "startPoint": 0, "fontSize": 16, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": true }
+  ]
+}

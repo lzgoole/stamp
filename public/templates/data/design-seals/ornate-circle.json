@@ -1,0 +1,15 @@
+{
+  "name": "Ornate Circle",
+  "category": "Design Seals",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 97, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "circle", "name": "Deco", "radius": 91, "strokeWidth": 1, "lineBreak": 50 },
+    { "type": "circle", "name": "Inner", "radius": 85, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "circle", "name": "Core", "radius": 40, "strokeWidth": 2, "lineBreak": 0 },
+    { "type": "text", "name": "Title", "text": "HERITAGE FOUNDATION", "radius": 74, "spacing": 90, "startPoint": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Year", "text": "★ SINCE 1988 ★", "radius": 74, "spacing": 60, "startPoint": 0, "fontSize": 12, "fontFamily": "Georgia", "bold": false, "italic": true, "reverse": true },
+    { "type": "straight-text", "name": "Emblem", "text": "❖", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 36, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

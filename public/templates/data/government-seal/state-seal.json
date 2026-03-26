@@ -1,0 +1,14 @@
+{
+  "name": "State Seal",
+  "category": "Government Seal",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 97, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "circle", "name": "Dashed", "radius": 90, "strokeWidth": 1, "lineBreak": 45 },
+    { "type": "circle", "name": "Inner", "radius": 84, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "text", "name": "State", "text": "STATE OF CALIFORNIA", "radius": 74, "spacing": 88, "startPoint": 0, "fontSize": 14, "fontFamily": "Times New Roman", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Dept", "text": "DEPARTMENT OF STATE", "radius": 74, "spacing": 80, "startPoint": 0, "fontSize": 12, "fontFamily": "Times New Roman", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Eagle", "text": "🦅", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 40, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pharmacy Seal",
+  "category": "Medical Stamps",
+  "color": "#15803d",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 92, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "CENTRAL PHARMACY", "radius": 78, "spacing": 85, "startPoint": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Sub", "text": "LICENSED SINCE 2010", "radius": 78, "spacing": 75, "startPoint": 0, "fontSize": 11, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Rx", "text": "Rx", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 40, "fontFamily": "Georgia", "bold": true, "italic": true }
+  ]
+}

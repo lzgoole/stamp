@@ -1,0 +1,11 @@
+{
+  "name": "Hazard Sign",
+  "category": "Government Seal",
+  "color": "#be123c",
+  "shape": "triangle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 92, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Icon", "text": "☢", "hPos": 50, "vPos": 42, "rotation": 0, "fontSize": 52, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Text", "text": "HAZARDOUS", "hPos": 50, "vPos": 65, "rotation": 0, "fontSize": 16, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

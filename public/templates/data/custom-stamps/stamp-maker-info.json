@@ -1,0 +1,13 @@
+{
+  "name": "Stamp Maker Info",
+  "category": "Custom Stamps",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Border", "width": 75, "height": 55, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Stars", "text": "✦  Stamp Maker  ✦", "hPos": 50, "vPos": 34, "rotation": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "L1", "text": "The Best in the World", "hPos": 50, "vPos": 44, "rotation": 0, "fontSize": 12, "fontFamily": "Georgia", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "L2", "text": "editstamp.com", "hPos": 50, "vPos": 54, "rotation": 0, "fontSize": 12, "fontFamily": "Arial", "bold": false, "italic": false },
+    { "type": "straight-text", "name": "Date", "text": "Date:__________", "hPos": 50, "vPos": 65, "rotation": 0, "fontSize": 12, "fontFamily": "Courier New", "bold": false, "italic": false }
+  ]
+}

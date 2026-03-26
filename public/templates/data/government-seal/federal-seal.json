@@ -1,0 +1,13 @@
+{
+  "name": "Federal Seal",
+  "category": "Government Seal",
+  "color": "#111827",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 96, "strokeWidth": 5, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 85, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "text", "name": "Top", "text": "FEDERAL GOVERNMENT", "radius": 75, "spacing": 85, "startPoint": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Bottom", "text": "OFFICIAL USE ONLY", "radius": 75, "spacing": 80, "startPoint": 0, "fontSize": 12, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Star", "text": "★", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 44, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

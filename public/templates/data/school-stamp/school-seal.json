@@ -1,0 +1,13 @@
+{
+  "name": "School Seal",
+  "category": "School Stamp",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 96, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 88, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "SPRINGFIELD HIGH SCHOOL", "radius": 78, "spacing": 90, "startPoint": 0, "fontSize": 13, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Motto", "text": "KNOWLEDGE IS POWER", "radius": 78, "spacing": 75, "startPoint": 0, "fontSize": 11, "fontFamily": "Georgia", "bold": false, "italic": true, "reverse": true },
+    { "type": "straight-text", "name": "Icon", "text": "🎓", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 38, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

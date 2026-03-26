@@ -1,0 +1,13 @@
+{
+  "name": "Public Library",
+  "category": "Library Seal",
+  "color": "#1e3a8a",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 95, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "circle", "name": "Inner", "radius": 87, "strokeWidth": 1, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "PUBLIC LIBRARY", "radius": 76, "spacing": 80, "startPoint": 0, "fontSize": 16, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "City", "text": "CITY OF NEW YORK", "radius": 76, "spacing": 75, "startPoint": 0, "fontSize": 12, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Book", "text": "📖", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 36, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}

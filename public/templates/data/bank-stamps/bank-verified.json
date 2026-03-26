@@ -1,0 +1,12 @@
+{
+  "name": "Bank Verified",
+  "category": "Bank Stamps",
+  "color": "#15803d",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 92, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "FIRST FEDERAL BANK", "radius": 78, "spacing": 85, "startPoint": 0, "fontSize": 14, "fontFamily": "Georgia", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Sub", "text": "VERIFIED ACCOUNT", "radius": 78, "spacing": 75, "startPoint": 0, "fontSize": 12, "fontFamily": "Georgia", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Check", "text": "✓", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 48, "fontFamily": "Arial", "bold": true, "italic": false }
+  ]
+}

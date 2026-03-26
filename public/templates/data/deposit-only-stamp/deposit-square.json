@@ -1,0 +1,11 @@
+{
+  "name": "Deposit Square",
+  "category": "Deposit Only Stamp",
+  "color": "#1e3a8a",
+  "shape": "square",
+  "layers": [
+    { "type": "rect", "name": "Border", "width": 65, "height": 40, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "straight-text", "name": "L1", "text": "FOR DEPOSIT ONLY", "hPos": 50, "vPos": 42, "rotation": 0, "fontSize": 16, "fontFamily": "Arial", "bold": true, "italic": false },
+    { "type": "straight-text", "name": "L2", "text": "ACCT #XXXXXX", "hPos": 50, "vPos": 56, "rotation": 0, "fontSize": 12, "fontFamily": "Courier New", "bold": false, "italic": false }
+  ]
+}

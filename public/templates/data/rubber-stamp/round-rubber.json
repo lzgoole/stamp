@@ -1,0 +1,10 @@
+{
+  "name": "Round Rubber",
+  "category": "Rubber Stamp",
+  "color": "#be123c",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Ring", "radius": 90, "strokeWidth": 5, "lineBreak": 0 },
+    { "type": "straight-text", "name": "Text", "text": "PAID", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 36, "fontFamily": "Impact", "bold": false, "italic": false }
+  ]
+}

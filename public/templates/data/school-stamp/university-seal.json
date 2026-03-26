@@ -1,0 +1,14 @@
+{
+  "name": "University Seal",
+  "category": "School Stamp",
+  "color": "#111827",
+  "shape": "circle",
+  "layers": [
+    { "type": "circle", "name": "Outer", "radius": 97, "strokeWidth": 4, "lineBreak": 0 },
+    { "type": "circle", "name": "Deco", "radius": 90, "strokeWidth": 1, "lineBreak": 35 },
+    { "type": "circle", "name": "Inner", "radius": 85, "strokeWidth": 3, "lineBreak": 0 },
+    { "type": "text", "name": "Name", "text": "STATE UNIVERSITY", "radius": 74, "spacing": 80, "startPoint": 0, "fontSize": 15, "fontFamily": "Times New Roman", "bold": true, "italic": false, "reverse": false },
+    { "type": "text", "name": "Year", "text": "FOUNDED 1890", "radius": 74, "spacing": 65, "startPoint": 0, "fontSize": 12, "fontFamily": "Times New Roman", "bold": false, "italic": false, "reverse": true },
+    { "type": "straight-text", "name": "Shield", "text": "🛡", "hPos": 50, "vPos": 50, "rotation": 0, "fontSize": 36, "fontFamily": "Arial", "bold": false, "italic": false }
+  ]
+}
